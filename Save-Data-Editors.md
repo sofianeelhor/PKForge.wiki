@@ -26,7 +26,7 @@ In Sun / Moon / Ultra Sun / Ultra Moon the bag entry also opens **Poké Beans** 
 
 <p align="center"><img src="images/pokedex-editor.png" alt="Pokédex editor" width="720" /></p>
 
-The Pokédex laid out like a PC box. **A** cycles a species through unseen → seen → caught, **Y** selects all the gaps, **L / R** turn pages, search at the top. Changes are staged and written when you leave with **B (Done)**.
+The Pokédex laid out like a PC box. **A** cycles a species between unseen, seen and caught, **Y** selects all the gaps, **L / R** turn pages, search at the top. Changes are staged and written when you leave with **B (Done)**.
 
 ## Trainer records · Fashion
 

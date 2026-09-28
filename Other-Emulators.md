@@ -11,4 +11,4 @@ So an emulator that is not in the list can still be used:
 Accepted file names: `.sav`, `.srm`, `.bin`, `.dat`, `.dsv`, `.bak`, `.main`, or no extension. Emulator padding (such as the extra bytes some emulators append to GBA saves) is detected and kept when PKForge writes.
 
 > [!NOTE]
-> These emulators are not tested one by one. If yours is not found, run **Settings → Misc → Scan report** and send it to us on [Discord](https://discord.gg/bMtzZmTDfu) so we can add a proper profile.
+> These emulators are not tested one by one. If yours is not found, run **Settings > Misc > Scan report** and send it to us on [Discord](https://discord.gg/bMtzZmTDfu) so we can add a proper profile.

@@ -1,6 +1,6 @@
 # For ROM hack developers
 
-Want PKForge to support your hack? This page explains how support works, exactly what we need from you, and why each piece matters. The more of this you can give us, the faster and safer the result.
+This page describes how ROM hack support is added to PKForge, what information we need from the hack's developers, and what each piece is used for.
 
 <p align="center"><img src="images/diagram-hack-onboarding.png" alt="Getting your ROM hack supported" width="920" /></p>
 

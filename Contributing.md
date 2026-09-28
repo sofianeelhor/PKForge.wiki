@@ -47,9 +47,9 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 
 ## Rules the codebase keeps
 
-1. **Data safety comes first.** Every write is validate → restore point → write, bulk operations included. An invalid candidate means no backup and no write, and tests cover it.
+1. **Data safety comes first.** Every write is validated, then backed up with a restore point, then written, bulk operations included. An invalid candidate means no backup and no write, and tests cover it.
 2. **Offline first.** Assets are bundled or cached; the app works without a network.
-3. **Layering.** Domain → Engine → Infrastructure → App. Game-specific behaviour lives in the Engine, not in the fork.
+3. **Layering.** The App uses the Engine and Infrastructure, which both build on Domain. Game-specific behaviour lives in the Engine, not in the fork.
 4. **Never ship secrets.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
 5. **Evidence.** Save-format work cites its source (engine source, a ground-truth save, a pinned commit), and data tables record where they come from.
 
@@ -62,4 +62,4 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 
 ## Reporting bugs
 
-Use **Settings → Misc → Share logs** and attach the zip to a [GitHub issue](https://github.com/sofianeelhor/PKForge/issues) or send it on [Discord](https://discord.gg/bMtzZmTDfu), with the steps that led to the problem and your device.
+Use **Settings > Misc > Share logs** and attach the zip to a [GitHub issue](https://github.com/sofianeelhor/PKForge/issues) or send it on [Discord](https://discord.gg/bMtzZmTDfu), with the steps that led to the problem and your device.

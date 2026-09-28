@@ -37,6 +37,6 @@ On handhelds with a second screen (AYN Thor, AYANEO, Retroid, Anbernic and other
 <p align="center"><img src="images/dual-box-inspector.png" alt="Box and inspector" width="920" /></p>
 <p align="center"><img src="images/dual-generate-species.png" alt="Pokédex picker and entry" width="920" /></p>
 
-- **Settings → Misc → Second screen: OFF** keeps PKForge on one screen, for example to run an emulator on the other.
+- **Settings > Misc > Second screen: OFF** keeps PKForge on one screen, for example to run an emulator on the other.
 - If PKForge is launched on the lower screen, it moves itself to the main one.
 - If the second screen fails to start, PKForge turns it off for the session and carries on with one screen.

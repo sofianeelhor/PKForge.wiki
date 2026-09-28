@@ -25,7 +25,7 @@ Press **B** on a cartridge (or long-press it) to:
 - **Rename** it on the shelf (the save itself is not renamed);
 - change its **cartridge color**;
 - **Set game…** when the edition is ambiguous or you want to override it;
-- **Hide** it from Home and pickers. Hidden saves come back from **Settings → Show hidden saves**.
+- **Hide** it from Home and pickers. Hidden saves come back from **Settings > Show hidden saves**.
 
 ## On a dual-screen device
 

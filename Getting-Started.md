@@ -1,6 +1,6 @@
 # Getting Started
 
-This page takes you from download to your first open save in a few minutes.
+How to install PKForge and open your first save.
 
 ## 1. Install
 
@@ -30,18 +30,18 @@ A short welcome plays, then the **Get started** menu opens:
 
 ## 3. The sprite pack (optional)
 
-PKForge ships with the sprites it needs. The sprite pack adds an offline set of animated Showdown sprites, HOME-style renders and item icons for a nicer look everywhere.
+PKForge ships with the sprites it needs. The sprite pack adds an offline set of animated Showdown sprites, HOME-style renders and item icons .
 
 - Size: about **600 MB**, downloaded once from the PKForge GitHub releases.
 - The download resumes if it is interrupted, and the archive is verified before use.
 - It only adds files and never overwrites your data.
-- Start it from **Get started** or from **Settings → Misc → Download full sprite pack**.
+- Start it from **Get started** or from **Settings > Misc > Download full sprite pack**.
 
 ## 4. Updates
 
-When a newer release exists, PKForge offers it when you reach Home: **Yes** downloads and installs it (Android asks you to confirm), **No** asks again later, **Don't remind me** skips that version. You can also check by hand from **Settings → Check for update**.
+When a newer release exists, PKForge offers it when you reach Home: **Yes** downloads and installs it (Android asks you to confirm), **No** asks again later, **Don't remind me** skips that version. You can also check by hand from **Settings > Check for update**.
 
-## 5. Controls in one minute
+## 5. Controls
 
 PKForge works fully with a gamepad and fully with touch. The footer at the bottom of every screen always shows what each button does right now.
 
@@ -59,4 +59,4 @@ More in [Controls & dual screens](Controls-and-Dual-Screens).
 
 ## Next
 
-→ [Link your emulator](Linking-Your-Emulator)
+Continue with [Linking your emulator](Linking-Your-Emulator).

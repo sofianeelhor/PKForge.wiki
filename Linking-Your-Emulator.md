@@ -8,7 +8,7 @@ A linked folder is called a *storage unit*. It stays linked across restarts, and
 
 ## The steps
 
-**1.** On Home press **Y (Link)**, or open **Settings → Link an emulator**. Choose the platform:
+**1.** On Home press **Y (Link)**, or open **Settings > Link an emulator**. Choose the platform:
 
 <p align="center"><img src="images/link-platforms.png" alt="Choose a platform" width="720" /></p>
 
@@ -64,7 +64,7 @@ Not in the list? See [Other emulators](Other-Emulators) and [Single save file](S
 - File names only act as a quick first filter: files ending in `.sav .srm .bin .dat .gci .dsv .bak .main`, or with no extension, are read. Empty files and files larger than 32 MB are skipped.
 - Folders that never hold battery saves are skipped to keep scans fast: `states`, `cheats`, `config`, `cores`, `shaders`, `screenshots`, `thumbnails`, `system`, `playlists` and similar. RetroArch's `roms` folder is skipped too.
 - **Save states are never read.** PKForge edits the battery save (the in-game save), which is what the game loads when it boots normally.
-- A scan runs once each time PKForge starts. After adding new saves, use **Settings → Misc → Rescan games**.
+- A scan runs once each time PKForge starts. After adding new saves, use **Settings > Misc > Rescan games**.
 
 ## "No saves found"
 
@@ -77,9 +77,9 @@ If a link finds nothing, the folder still stays linked and PKForge tells you whe
 3. **The file is not a Pokémon save.** Files that look like saves but do not read as one are counted as *rejected* in the scan report.
 4. **Android hides the folder.** Some emulators keep saves in `Android/data/...`, which newer Android versions do not show in the picker. Export the save from the emulator and use [Single save file](Single-Save-File).
 
-**Settings → Misc → Scan report** shows exactly what was scanned, accepted and rejected, and why. You can copy it and send it to us on [Discord](https://discord.gg/bMtzZmTDfu).
+**Settings > Misc > Scan report** shows exactly what was scanned, accepted and rejected, and why. You can copy it and send it to us on [Discord](https://discord.gg/bMtzZmTDfu).
 
-To remove a link: **Settings → Manage linked storage → Unlink**. Your files stay on the device.
+To remove a link: **Settings > Manage linked storage > Unlink**. Your files stay on the device.
 
 ## Emulated consoles (3DS, Switch)
 

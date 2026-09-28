@@ -14,7 +14,7 @@ PKForge supports these ROM hacks with their own data (species, moves, items, for
 
 ## How they are recognised
 
-Nothing to rename or configure: the hack is detected from the save itself (Unbound and GS Chronicles by their save signature, Radical Red by its section layout, Luminescent Platinum by its size and header, Compass by a marker in the save). Link the emulator folder as usual.
+The hack is detected from the save itself (Unbound and GS Chronicles by their save signature, Radical Red by its section layout, Luminescent Platinum by its size and header, Compass by a marker in the save). Link the emulator folder as usual.
 
 ## Differences from official games
 

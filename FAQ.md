@@ -22,7 +22,7 @@ No. PKForge edits the in-game (battery) save. Save states are never read or writ
 Yes, both ways, with a preview of every change first. See [Moving Pokémon between games](Transfers).
 
 **Where is my Bank stored? Can I back it up?**
-In PKForge's private storage. Back it up with **Bank → Export → Folder of .pk files**. Uninstalling PKForge deletes the Bank.
+In PKForge's private storage. Back it up with **Bank > Export > Folder of .pk files**. Uninstalling PKForge deletes the Bank.
 
 **Does it work on phones, or only handhelds?**
 Any 64-bit ARM Android device. Dual-screen handhelds get the companion screen as a bonus.
@@ -37,4 +37,4 @@ It opens read-only with a warning unless it keeps the official save format. Hack
 Not yet. In the meantime, a sync app (Google Drive, OneDrive, Syncthing, FolderSync…) can keep your emulator's save folder backed up; PKForge works on the same folder.
 
 **How do I report a bug?**
-**Settings → Misc → Share logs**, then post the zip on [Discord](https://discord.gg/bMtzZmTDfu) with what you were doing.
+**Settings > Misc > Share logs**, then post the zip on [Discord](https://discord.gg/bMtzZmTDfu) with what you were doing.

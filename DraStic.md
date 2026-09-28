@@ -7,7 +7,7 @@
 ## Steps
 
 1. Save in game and close DraStic.
-2. In PKForge: **Y (Link) → Nintendo DS → DraStic → Choose folder**.
+2. In PKForge: **Y (Link) > Nintendo DS > DraStic > Choose folder**.
 3. Select DraStic's **`backup`** folder (it contains the `.dsv` battery saves), or the DraStic data folder above it.
 
 DraStic's save states live in a separate folder and are never read.

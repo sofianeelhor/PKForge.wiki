@@ -1,6 +1,6 @@
 # Restore points & write safety
 
-PKForge writes directly into your emulator's save file. It is built so that a write either succeeds cleanly or does not happen, and so that every write can be undone.
+PKForge writes directly into your emulator's save file. A write either completes or leaves the file unchanged, and each one can be undone from a restore point.
 
 ## What happens on every write
 
@@ -12,7 +12,7 @@ PKForge writes directly into your emulator's save file. It is built so that a wr
 4. Only the slots you edited may differ from the original. Anything else changing stops the write.
 5. A **restore point** of the current file is taken, then the file is written.
 
-Every failure message ends the same way: *the original was not touched*.
+When a check fails, the message says so and the original file is left as it was.
 
 The container your emulator uses is kept exactly as it was: RetroArch's compressed `.srm`, emulator padding at the end of GBA saves, DeSmuME footers on DS saves, GameCube `.gci` headers.
 
@@ -25,7 +25,7 @@ The container your emulator uses is kept exactly as it was: RetroArch's compress
 - PKForge keeps the **20 most recent restore points in total**, across all your saves. Older ones are removed as new ones are made.
 - Stored in PKForge's private storage, so they are deleted if you uninstall the app.
 
-Open them from **Settings → Restore points**, or inside a save from **Y (Save data) → Restore points**.
+Open them from **Settings > Restore points**, or inside a save from **Y (Save data) > Restore points**.
 
 ## Restoring
 
@@ -36,8 +36,8 @@ Open them from **Settings → Restore points**, or inside a save from **Y (Save 
 > [!WARNING]
 > The list shows the restore points of **all** your games. Check the game name and time before restoring: pick one that belongs to the save you have open.
 
-## Your part
+## Before and after editing
 
 - Save in game and **close the emulator** before editing.
 - After editing, **start the game normally**. Never load a save state made before the edit: it contains the old save and will overwrite your changes the next time the game saves.
-- Keep your own copies of saves you care about. Restore points are a safety net, not a backup plan.
+- Keep your own copies of saves you care about: PKForge only keeps the 20 most recent restore points.

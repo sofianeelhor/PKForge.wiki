@@ -9,7 +9,7 @@ Azahar and Lime3DS share the Citra save layout, so they link the same way.
 ## Steps
 
 1. Save in game and close the emulator.
-2. In PKForge: **Y (Link) → Nintendo 3DS → Azahar / Lime3DS → Choose folder**.
+2. In PKForge: **Y (Link) > Nintendo 3DS > Azahar / Lime3DS > Choose folder**.
 3. Select the **user folder you picked during the emulator's first setup**: the one that contains `sdmc`.
 
 <p align="center"><img src="images/picker-azahar.png" alt="The Azahar user folder" width="720" /></p>

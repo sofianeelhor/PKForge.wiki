@@ -1,10 +1,10 @@
 # Moving Pokémon between games
 
-PKForge moves Pokémon between any two supported games, **Gen 1 to Gen 9, in either direction**, through the Bank or directly from a save (**+ → Send to another game…** / **Copy to another game…**).
+PKForge moves Pokémon between any two supported games, **Gen 1 to Gen 9, in either direction**, through the Bank or directly from a save (**+ > Send to another game…** / **Copy to another game…**).
 
 <p align="center"><img src="images/send-to-game.png" alt="Choose the destination" width="720" /></p>
 
-From the Bank, **+ → Send to game…** lists every save on your shelf; the one currently open is marked *connected*:
+From the Bank, **+ > Send to game…** lists every save on your shelf; the one currently open is marked *connected*:
 
 <p align="center"><img src="images/bank-send-pick.png" alt="Pick the destination game from the Bank" width="720" /></p>
 

@@ -38,7 +38,7 @@ Top strip: page arrows and the box counter, then **Boxes**, **Export**, **Import
 
 ## Taking Pokémon out
 
-**+ → Send to game…** (moves it) or **Copy to game…** (keeps it in the Bank), then pick the game. PKForge shows a preview before anything is written. See [Moving Pokémon between games](Transfers).
+**+ > Send to game…** (moves it) or **Copy to game…** (keeps it in the Bank), then pick the game. PKForge shows a preview before anything is written. See [Moving Pokémon between games](Transfers).
 
 ## Export
 

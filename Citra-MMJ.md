@@ -7,7 +7,7 @@
 ## Steps
 
 1. Save in game and close Citra MMJ.
-2. In PKForge: **Y (Link) → Nintendo 3DS → Citra MMJ → Choose folder**.
+2. In PKForge: **Y (Link) > Nintendo 3DS > Citra MMJ > Choose folder**.
 3. In the Android picker, open the **Citra MMJ** entry in the side menu (Citra MMJ exposes its own storage there), then select **`citra-emu`**.
 
 | Android | Where `citra-emu` lives |

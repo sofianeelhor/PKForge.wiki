@@ -10,7 +10,7 @@
 ## Steps
 
 1. Save in game and close Pizza Boy completely.
-2. In PKForge: **Y (Link) → Game Boy Advance → Pizza Boy A (GBA)**, or **Game Boy / Game Boy Color → Pizza Boy C (GB/GBC)**.
+2. In PKForge: **Y (Link) > Game Boy Advance > Pizza Boy A (GBA)**, or **Game Boy / Game Boy Color > Pizza Boy C (GB/GBC)**.
 3. Press **Choose folder** and select the folder that contains the **battery saves (`.sav`)**, not the save states.
 
 PKForge looks in `save` or `saves` subfolders automatically, so you can also pick their parent folder.

@@ -36,7 +36,7 @@ Only the editors that apply to the game are shown.
 
 ## The summary
 
-**+ → Summary** opens the full-screen summary. **◀ ▶** turn pages, **L / R** go to the previous / next Pokémon, **X** opens the editor, **B** closes.
+**+ > Summary** opens the full-screen summary. **◀ ▶** turn pages, **L / R** go to the previous / next Pokémon, **X** opens the editor, **B** closes.
 
 <p align="center"><img src="images/dual-summary.png" alt="Summary with the box on the second screen" width="920" /></p>
 
@@ -55,7 +55,7 @@ Only the editors that apply to the game are shown.
 
 <p align="center"><img src="images/evolve.png" alt="Evolution" width="720" /></p>
 
-**+ → Evolve…** shows every evolution the Pokémon has, with the stat changes, the new ability and the Pokédex entry. Trade evolutions work too: PKForge performs the link trade for you.
+**+ > Evolve…** shows every evolution the Pokémon has, with the stat changes, the new ability and the Pokédex entry. Trade evolutions work too: PKForge performs the link trade for you.
 
 ## Sharing
 

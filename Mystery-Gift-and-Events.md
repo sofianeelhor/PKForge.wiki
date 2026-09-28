@@ -4,7 +4,7 @@ PKForge bundles the **full Mystery Gift database** offline: every Wonder Card fr
 
 ## The event gallery
 
-In a save: **Y (Save data) → Wonder cards → Event gallery**. Or **+ on an empty slot → From event database**.
+In a save: **Y (Save data) > Wonder cards > Event gallery**. Or **+ on an empty slot > From event database**.
 
 <p align="center"><img src="images/dual-event-gallery.png" alt="Event gallery and a Wonder Card" width="920" /></p>
 
@@ -26,4 +26,4 @@ On Home, **Events** opens:
 
 ## Key item events
 
-Tickets and event items (Eon Ticket, Aurora / Mystic Ticket, Old Sea Map, Member Card, Oak's Letter, Azure Flute, Secret Key, Enigma Stone, Liberty Pass, GS Ball) are in **Save data → World & events → Key item events**. See [Save data editors](Save-Data-Editors#world--events).
+Tickets and event items (Eon Ticket, Aurora / Mystic Ticket, Old Sea Map, Member Card, Oak's Letter, Azure Flute, Secret Key, Enigma Stone, Liberty Pass, GS Ball) are in **Save data > World & events > Key item events**. See [Save data editors](Save-Data-Editors#world--events).

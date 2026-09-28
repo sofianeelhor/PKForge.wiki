@@ -12,12 +12,12 @@ Open it from **Dex Autopilot** on Home.
 - Evolves spare Pokémon that only evolve by trading (like Kadabra) on the way.
 - Tells you what is left to catch, and in which of your games.
 
-## What it never does
+## Limits
 
-- **Never copies**: every Pokémon moves, none is duplicated.
-- Never takes a game's only one of a species, or your party, unless you allow it.
-- Never touches Hardcore, ROM hack or read-only saves.
-- Writes nothing until you press **Apply**, and makes a restore point for each game it touches.
+- Pokémon are moved, not copied, so nothing is duplicated.
+- A game's only copy of a species and your party are left alone unless you allow them.
+- Hardcore, ROM hack and read-only saves are skipped.
+- Nothing is written before you press **Apply**, and each game it changes gets a restore point.
 
 ## The four steps
 

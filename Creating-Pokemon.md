@@ -27,7 +27,7 @@ Press **+** on an empty slot:
 <p align="center"><img src="images/dual-generate-result.png" alt="The generated Pokémon, legal" width="920" /></p>
 
 > [!TIP]
-> By default a generated Pokémon is owned by the open save's trainer. **Settings → Misc → Generated Pokémon obey trainer: OFF** lets Auto Legality use its own trainer data instead.
+> By default a generated Pokémon is owned by the open save's trainer. **Settings > Misc > Generated Pokémon obey trainer: OFF** lets Auto Legality use its own trainer data instead.
 
 ## More ways to fill boxes
 

@@ -12,7 +12,7 @@ PKForge opens the save files your emulators already write, lets you edit and mov
 
 | | |
 |---|---|
-| **New to PKForge?** | [Getting Started](Getting-Started) → [Linking your emulator](Linking-Your-Emulator) → [The Home screen](The-Home-Screen) |
+| **New to PKForge?** | [Getting Started](Getting-Started), then [Linking your emulator](Linking-Your-Emulator) and [The Home screen](The-Home-Screen) |
 | **Link an emulator** | [RetroArch](RetroArch) · [Pizza Boy](Pizza-Boy) · [Linkboy](Linkboy) · [melonDS](melonDS) · [DraStic](DraStic) · [Dolphin](Dolphin) · [Azahar / Lime3DS](Azahar-and-Lime3DS) · [Citra MMJ](Citra-MMJ) · [Eden](Eden) · [Other emulators](Other-Emulators) · [Single save file](Single-Save-File) |
 | **Edit a save** | [The box view](The-Box-View) · [Editing a Pokémon](Editing-a-Pokemon) · [Creating Pokémon](Creating-Pokemon) · [Legality](Legality) · [Save data editors](Save-Data-Editors) · [Storage tools](Storage-Tools) |
 | **Your collection** | [The Bank](The-Bank) · [Moving Pokémon between games](Transfers) · [Mystery Gift & events](Mystery-Gift-and-Events) · [Living Dex Autopilot](Living-Dex-Autopilot) · [Poképark](Pokepark) |
@@ -20,11 +20,11 @@ PKForge opens the save files your emulators already write, lets you edit and mov
 | **The app** | [Settings](Settings) · [Controls & dual screens](Controls-and-Dual-Screens) · [Supported games](Supported-Games) · [ROM hacks](ROM-Hacks) |
 | **Build with us** | [For ROM hack developers](For-ROM-Hack-Developers) · [Contributing](Contributing) · [Credits](Credits) |
 
-## The one rule
+## Before you edit
 
 <p align="center"><img src="images/diagram-edit-cycle.png" alt="Save in game, edit, restore point, write, start the game normally" width="900" /></p>
 
-Save in game and close the emulator before you edit. When you are done, start the game normally. **Never load an old save state afterwards**: a save state carries its own copy of the save and silently undoes your edits.
+Save in game and close the emulator before you edit, and start the game normally afterwards. Do not load a save state made before the edit: it holds its own copy of the save and would undo your changes.
 
 ## Links
 
