@@ -28,7 +28,7 @@ A short welcome plays, then the **Get started** menu opens:
 | **Download the sprite pack** | Optional ~600 MB download of high-quality sprites (see below). |
 | **Maybe later** | Close the menu. Everything is reachable later from Home. |
 
-## 3. The sprite pack (optional)
+## 3. The sprite pack (Recommended)
 
 PKForge ships with the sprites it needs. The sprite pack adds an offline set of animated Showdown sprites, HOME-style renders and item icons .
 

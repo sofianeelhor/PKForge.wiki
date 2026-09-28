@@ -16,7 +16,7 @@ Name, TID, SID, money and gender. Read-only in [Hardcore mode](Legality#hardcore
 
 <p align="center"><img src="images/bag.png" alt="Bag" width="720" /></p>
 
-Every pouch (**L / R** or the arrows switch pouch). **◀ ▶** adjust a quantity, **A** types an exact count, **+ Add item** adds one. The game's own limits apply.
+Every pouch (**L / R** or the arrows switch pouch). **Left / Right** adjust a quantity, **A** types an exact count, **+ Add item** adds one. The game's own limits apply.
 
 **Item presets** save the current bag as a preset and apply it to other saves of the same generation later: *Save current bag as preset*, then *My item presets* to apply, update, rename or delete. PKForge also includes ready-made presets.
 

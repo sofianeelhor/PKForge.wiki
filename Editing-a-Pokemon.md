@@ -36,7 +36,7 @@ Only the editors that apply to the game are shown.
 
 ## The summary
 
-**+ > Summary** opens the full-screen summary. **◀ ▶** turn pages, **L / R** go to the previous / next Pokémon, **X** opens the editor, **B** closes.
+**+ > Summary** opens the full-screen summary. **Left / Right** turn pages, **L / R** go to the previous / next Pokémon, **X** opens the editor, **B** closes.
 
 <p align="center"><img src="images/dual-summary.png" alt="Summary with the box on the second screen" width="920" /></p>
 
