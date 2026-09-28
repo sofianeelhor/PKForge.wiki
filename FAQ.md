@@ -3,6 +3,18 @@
 **Is PKForge free?**
 Yes. It is open source under the GPLv3 license.
 
+**Is PKForge a better PKSM?**
+No, and it does not try to be. PKSM runs on the 3DS; PKForge runs on Android. They solve the same kind of problem on different platforms. PKSM's codebase is excellent, and PKForge started as the PKSM I wished I had on my AYN Thor. Starting from scratch on Android simply left room for a few extra features that the 3DS makes harder. Its look is a tribute to PKSM, and its chrome is reused under PKSM's license with thanks (see [Credits](Credits)).
+
+**Why not just use PKHeX?**
+PKHeX is a desktop program. Getting it to run properly on an Android handheld is painful, and that pain is why PKForge exists: a touch- and gamepad-first app that reads your emulator folders directly. If you edit your saves on a PC, PKHeX is the right tool.
+
+**So PKForge is "just a PKHeX fork"?**
+PKForge uses PKHeX.Core, the engine inside PKHeX, and keeps a small fork of it for save formats PKHeX does not cover (Luminescent Platinum, Compass). Everything else (the app, the Bank, emulator linking, the ROM hack engines) is PKForge's own code. None of it would exist without PKHeX: we are deeply grateful to Kaphotics and to everyone who has contributed to PKHeX over the years.
+
+**Can you add my favourite ROM hack?**
+Ask nicely on [Discord](https://discord.gg/bMtzZmTDfu) or in a GitHub issue and it will be considered. Supporting a hack takes real work for each one (its save format, its data, tests with real saves), so not every hack can be covered. Priority goes to popular, actively played hacks, especially when their developers can share the details listed in [For ROM hack developers](For-ROM-Hack-Developers). A small FireRed edit that three people play is unlikely to make the cut.
+
 **Do I need root?**
 No. PKForge only reads folders you grant it through Android's own folder picker.
 

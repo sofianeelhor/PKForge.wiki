@@ -1,10 +1,12 @@
 # Credits
 
-PKForge is developed by [@22sh](https://github.com/sofianeelhor). Logo by @spritedmistery.
+PKForge is developed by [@22sh](https://github.com/sofianeelhor).
+
+The PKForge logo and several of the app's assets are by [**spritedmistery**](https://www.instagram.com/spritedmistery/). Thank you!
 
 ## Built on
 
-- [PKHeX](https://github.com/kwsch/PKHeX) by Kaphotics and contributors: save formats and legality (GPLv3).
+- [PKHeX](https://github.com/kwsch/PKHeX) by Kaphotics and every contributor over the years: save formats and legality (GPLv3). PKForge would not exist without it.
 - [PKHeX-Plugins / Auto Legality Mod](https://github.com/santacrab2/PKHeX-Plugins): offline legal generation.
 - [PKSM](https://github.com/FlagBrew/PKSM) by FlagBrew: the pixel chrome (buttons, bars, text boxes, icons) is reused and adapted under GPLv3.
 - Pokémon sprites and ribbon art from PKHeX; item art from [PokéAPI](https://pokeapi.co/); Pokérus sprites from the [Bulbagarden Archives](https://archives.bulbagarden.net/).
