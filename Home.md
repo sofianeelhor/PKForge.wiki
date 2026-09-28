@@ -12,7 +12,7 @@ PKForge opens the save files your emulators already write, lets you edit and mov
 
 | | |
 |---|---|
-| **New to PKForge?** | [Getting Started](Getting-Started), then [Linking your emulator](Linking-Your-Emulator) and [The Home screen](The-Home-Screen) |
+| **New to PKForge?** | [Getting Started](Getting-Started), then [Linking your emulator](Linking-Your-Emulator), [Choosing the right folder](Choosing-the-Right-Folder) and [The Home screen](The-Home-Screen) |
 | **Link an emulator** | [RetroArch](RetroArch) · [Pizza Boy](Pizza-Boy) · [Linkboy](Linkboy) · [melonDS](melonDS) · [DraStic](DraStic) · [Dolphin](Dolphin) · [Azahar / Lime3DS](Azahar-and-Lime3DS) · [Citra MMJ](Citra-MMJ) · [Eden](Eden) · [Other emulators](Other-Emulators) · [Single save file](Single-Save-File) |
 | **Edit a save** | [The box view](The-Box-View) · [Editing a Pokémon](Editing-a-Pokemon) · [Creating Pokémon](Creating-Pokemon) · [Legality](Legality) · [Save data editors](Save-Data-Editors) · [Storage tools](Storage-Tools) |
 | **Your collection** | [The Bank](The-Bank) · [Moving Pokémon between games](Transfers) · [Mystery Gift & events](Mystery-Gift-and-Events) · [Living Dex Autopilot](Living-Dex-Autopilot) · [Poképark](Pokepark) |

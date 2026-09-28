@@ -8,7 +8,9 @@
 
 1. Save in game and close Eden.
 2. In PKForge: **Y (Link) > Nintendo Switch > Eden > Choose folder**.
-3. Select Eden's **files root**, the folder that contains its emulated storage (`nand`). Picking `nand` or `nand/user` also works.
+3. Open the side menu (**☰**), tap **Eden Nightly** (or *Eden*), and press **Use this folder** at the top level, where `nand` is visible. Picking `nand` or `nand/user` also works.
+
+<p align="center"><img src="images/picker-eden-root.png" alt="Eden's folder in the picker" width="720" /></p>
 
 PKForge looks under `nand/user/save` and recognises each game by its title ID folder:
 

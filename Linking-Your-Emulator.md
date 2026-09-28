@@ -28,7 +28,7 @@ Game Boy / Game Boy Color, Nintendo DS and Nintendo 3DS:
 
 <p align="center"><img src="images/guide-retroarch.png" alt="Link RetroArch guidance" width="720" /></p>
 
-**4.** In the Android picker, open the emulator's save folder and press **Use this folder**, then **Allow**:
+**4.** In the Android picker (see [Choosing the right folder](Choosing-the-Right-Folder) if you are unsure where to look), open the emulator's save folder and press **Use this folder**, then **Allow**:
 
 <p align="center"><img src="images/picker-retroarch.png" alt="Android folder picker" width="720" /></p>
 <p align="center"><img src="images/picker-allow.png" alt="Allow access" width="720" /></p>
@@ -72,6 +72,7 @@ Not in the list? See [Other emulators](Other-Emulators) and [Single save file](S
 
 If a link finds nothing, the folder still stays linked and PKForge tells you where to point instead. The usual causes:
 
+1. **Wrong folder.** See [Choosing the right folder](Choosing-the-Right-Folder).
 1. **Wrong level of folder.** Pick the folder that *contains* the saves (or its parent), not a file and not an unrelated folder.
 2. **The emulator keeps saves elsewhere.** Many emulators have a "save folder" setting. Check it and link that folder.
 3. **The file is not a Pokémon save.** Files that look like saves but do not read as one are counted as *rejected* in the scan report.

@@ -8,7 +8,7 @@
 
 1. Save in game and **stop emulation** in Dolphin.
 2. In PKForge: **Y (Link) > GameCube > Dolphin > Choose folder**.
-3. Select Dolphin's `GC` folder, a region folder (`GC/USA`, `GC/EUR`, `GC/JAP`), or `Card A` / `Card B`. The default layout is `GC/<region>/Card A` and `GC/<region>/Card B`.
+3. Open the side menu (**☰**) and tap **Dolphin Emulator**, then select the top folder, Dolphin's `GC` folder, a region folder (`GC/USA`, `GC/EUR`, `GC/JAP`), or `Card A` / `Card B`. The default layout is `GC/<region>/Card A` and `GC/<region>/Card B`.
 
 ## Memory cards (`.raw`, `.gcp`)
 

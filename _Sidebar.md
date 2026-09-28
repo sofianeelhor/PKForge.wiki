@@ -3,6 +3,7 @@
 **Getting started**
 - [Getting Started](Getting-Started)
 - [Linking your emulator](Linking-Your-Emulator)
+- [Choosing the right folder](Choosing-the-Right-Folder)
 - [The Home screen](The-Home-Screen)
 - [Supported games](Supported-Games)
 

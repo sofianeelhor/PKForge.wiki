@@ -14,6 +14,9 @@ One RetroArch link covers every core and every platform: link it once, from any 
 
 <p align="center"><img src="images/picker-retroarch.png" alt="Picking the RetroArch folder" width="720" /></p>
 
+> [!WARNING]
+> The picker's side menu has a **RetroArch (AArch64)** entry. It shows RetroArch's internal files, not your saves. Use your device's storage instead. See [Choosing the right folder](Choosing-the-Right-Folder#retroarch-do-not-use-its-entry).
+
 The default location on Android is `RetroArch/saves` at the root of internal storage. If you changed it, the current one is under RetroArch **Settings > Directory > Save Files**.
 
 ## Good to know
