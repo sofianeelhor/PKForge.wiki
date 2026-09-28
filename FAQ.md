@@ -4,7 +4,7 @@
 Yes. It is open source under the GPLv3 license.
 
 **Is PKForge a better PKSM?**
-No, and it does not try to be. PKSM runs on the 3DS; PKForge runs on Android. They solve the same kind of problem on different platforms. PKSM's codebase is excellent, and PKForge started as the PKSM I wished I had on my AYN Thor. Starting from scratch on Android simply left room for a few extra features that the 3DS makes harder. Its look is a tribute to PKSM, and its chrome is reused under PKSM's license with thanks (see [Credits](Credits)).
+No, and it does not try to be. PKSM runs on the 3DS; PKForge runs on Android. They solve the same kind of problem on different platforms. PKSM's codebase is excellent, and PKForge started as the PKSM I wished I had on my AYN Thor. Starting from scratch on Android simply left room for a few extra features that the 3DS makes harder. Its look is a tribute to PKSM, and PKSM's interface graphics are reused under PKSM's license with thanks (see [Credits](Credits)).
 
 **Why not just use PKHeX?**
 PKHeX is a desktop program. Getting it to run properly on an Android handheld is painful, and that pain is why PKForge exists: a touch- and gamepad-first app that reads your emulator folders directly. If you edit your saves on a PC, PKHeX is the right tool.
@@ -37,7 +37,7 @@ Yes, both ways, with a preview of every change first. See [Moving Pokémon betwe
 In PKForge's private storage. Back it up with **Bank > Export > Folder of .pk files**. Uninstalling PKForge deletes the Bank.
 
 **Does it work on phones, or only handhelds?**
-Any 64-bit ARM Android device. Dual-screen handhelds get the companion screen as a bonus.
+Any 64-bit ARM Android device. On dual-screen handhelds, PKForge also uses the second screen.
 
 **My emulator is not listed.**
 It probably still works: see [Other emulators](Other-Emulators).

@@ -30,7 +30,7 @@ A short welcome plays, then the **Get started** menu opens:
 
 ## 3. The sprite pack (Recommended)
 
-PKForge ships with the sprites it needs. The sprite pack adds an offline set of animated Showdown sprites, HOME-style renders and item icons .
+PKForge already includes the sprites it needs. The sprite pack adds an offline set of animated Showdown sprites, HOME-style renders and item icons .
 
 - Size: about **600 MB**, downloaded once from the PKForge GitHub releases.
 - The download resumes if it is interrupted, and the archive is verified before use.

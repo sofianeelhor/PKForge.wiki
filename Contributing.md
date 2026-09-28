@@ -13,7 +13,7 @@ Two submodules come with it:
 | Path | What |
 |---|---|
 | `external/PKHeX` | PKForge's fork of PKHeX.Core, [sofianeelhor/PKForge-PKHeX](https://github.com/sofianeelhor/PKForge-PKHeX). It only carries what PKHeX cannot: save formats and data for games PKHeX does not know (Luminescent Platinum, Compass), one `pkforge/*` branch per change. |
-| `external/PKHeX-Plugins` | The Auto Legality Mod sources, compiled in-process by `src/PKForge.AutoMod` against the pinned PKHeX.Core so the two can never drift. |
+| `external/PKHeX-Plugins` | The Auto Legality Mod sources, built directly into the app by `src/PKForge.AutoMod` against the pinned PKHeX.Core so the two can never drift. |
 
 ## Build and test
 
@@ -28,7 +28,7 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 
 - Warnings are errors everywhere. A raw `&` or `<` in a `///` comment breaks the build.
 - Debug builds use Fast Deployment and do not run from a plain `adb install`; use a Release build for on-device testing.
-- The UI chrome can be previewed off-device: `dotnet run --project tools/ChromePreview` renders every component to PNG.
+- The interface components can be previewed off-device: `dotnet run --project tools/ChromePreview` renders every component to PNG.
 - Tests that need real saves read them from `.local-testdata/` and are skipped when the file is absent. Save files are never committed.
 
 ## Architecture
@@ -50,7 +50,7 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 1. **Data safety comes first.** Every write is validated, then backed up with a restore point, then written, bulk operations included. An invalid candidate means no backup and no write, and tests cover it.
 2. **Offline first.** Assets are bundled or cached; the app works without a network.
 3. **Layering.** The App uses the Engine and Infrastructure, which both build on Domain. Game-specific behaviour lives in the Engine, not in the fork.
-4. **Never ship secrets.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
+4. **No secrets in the app.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
 5. **Evidence.** Save-format work cites its source (engine source, a real save used for validation, a pinned commit), and data tables record where they come from.
 
 ## Pull requests

@@ -8,7 +8,7 @@ The PKForge logo and several of the app's assets are by [**spritedmistery**](htt
 
 - [PKHeX](https://github.com/kwsch/PKHeX) by Kaphotics and every contributor over the years: save formats and legality (GPLv3). PKForge would not exist without it.
 - [PKHeX-Plugins / Auto Legality Mod](https://github.com/santacrab2/PKHeX-Plugins): offline legal generation.
-- [PKSM](https://github.com/FlagBrew/PKSM) by FlagBrew: the pixel chrome (buttons, bars, text boxes, icons) is reused and adapted under GPLv3.
+- [PKSM](https://github.com/FlagBrew/PKSM) by FlagBrew: the pixel interface graphics (buttons, bars, text boxes, icons) is reused and adapted under GPLv3.
 - Pokémon sprites and ribbon art from PKHeX; item art from [PokéAPI](https://pokeapi.co/); Pokérus sprites from the [Bulbagarden Archives](https://archives.bulbagarden.net/).
 - Icons and emulator-menu illustrations from [game-icons.net](https://game-icons.net/) (CC BY 3.0: Lorc, Delapouite and other artists).
 - [Project Pokémon's event gallery](https://github.com/projectpokemon/EventsGallery): the Mystery Gift database.

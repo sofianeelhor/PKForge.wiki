@@ -101,7 +101,7 @@ Whether IDs or the layout change between your releases, and which versions exist
 
 Your permission to redistribute the data and art, the license, and the name you want credited.
 
-*Why:* we only ship what we are allowed to ship. Data contributors are thanked by name in the release notes and in [Credits](Credits).
+*Why:* we only include what we are allowed to redistribute. Data contributors are thanked by name in the release notes and in [Credits](Credits).
 
 ### Not needed
 
@@ -118,8 +118,8 @@ Encounter tables and learnsets. ROM hack saves get no legality verdict, so PKFor
 1. We check the layout and pick the route.
 2. We add detection, then the tables, then the read and write paths.
 3. Your sample saves become tests: read, edit, write, re-read, byte-identical when nothing changed.
-4. Until full support ships, your hack is protected by the safety net: suspected hacks open read-only (see [ROM hacks](ROM-Hacks#unsupported-hacks)).
-5. Support ships in a release, with credit to you.
+4. Until support is released, your hack is protected by the safety net: suspected hacks open read-only (see [ROM hacks](ROM-Hacks#unsupported-hacks)).
+5. Support is released in an update, with credit to you.
 
 ## For contributors writing the code
 
