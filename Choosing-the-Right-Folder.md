@@ -12,7 +12,7 @@ The picker opens on the last folder you visited. Tap **☰** at the top left to 
 </p>
 
 - **Your device** (here *AYN Thor*) is the normal internal storage: `RetroArch`, `ROMs`, `Download`…
-- Below it, some emulators add **their own entry** (Eden Nightly, Dolphin Emulator, Cemu, citron…). Such an entry opens the emulator's private folder, which Android otherwise hides. Whether an entry holds your saves depends on the emulator, so check the table below.
+- Below it, some emulators add **their own entry** through Android's Storage Access Framework (a *DocumentsProvider*) (Eden Nightly, Dolphin Emulator, Cemu, citron…). Such an entry opens the emulator's private folder, which Android otherwise hides. Whether an entry holds your saves depends on the emulator, so check the table below.
 
 ## Which entry, which folder
 

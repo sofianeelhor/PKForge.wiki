@@ -8,7 +8,14 @@
 
 1. Save in game and close Eden.
 2. In PKForge: **Y (Link) > Nintendo Switch > Eden > Choose folder**.
-3. Open the side menu (**☰**), tap **Eden Nightly** (or *Eden*), and press **Use this folder** at the top level, where `nand` is visible. Picking `nand` or `nand/user` also works.
+3. In the Android picker, open the side menu (**☰**). Eden adds its own entry there:
+
+<p align="center">
+<img src="images/picker-roots.png" alt="The picker side menu with emulator entries" width="440" />
+<img src="images/picker-roots-2.png" alt="More entries" width="440" />
+</p>
+
+   Tap **Eden Nightly** (or *Eden*), and press **Use this folder** at the top level, where `nand` is visible. Picking `nand` or `nand/user` also works.
 
 <p align="center"><img src="images/picker-eden-root.png" alt="Eden's folder in the picker" width="720" /></p>
 

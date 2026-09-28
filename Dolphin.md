@@ -10,6 +10,8 @@
 2. In PKForge: **Y (Link) > GameCube > Dolphin > Choose folder**.
 3. Open the side menu (**☰**) and tap **Dolphin Emulator**, then select the top folder, Dolphin's `GC` folder, a region folder (`GC/USA`, `GC/EUR`, `GC/JAP`), or `Card A` / `Card B`. The default layout is `GC/<region>/Card A` and `GC/<region>/Card B`.
 
+<p align="center"><img src="images/picker-dolphin-root.png" alt="Dolphin's own entry in the picker, showing the GC folder" width="720" /></p>
+
 ## Memory cards (`.raw`, `.gcp`)
 
 PKForge edits **individual `.gci` saves**, not whole memory card images. If your games live in a `.raw` memory card, choose one of these:
