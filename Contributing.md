@@ -51,7 +51,7 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 2. **Offline first.** Assets are bundled or cached; the app works without a network.
 3. **Layering.** The App uses the Engine and Infrastructure, which both build on Domain. Game-specific behaviour lives in the Engine, not in the fork.
 4. **Never ship secrets.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
-5. **Evidence.** Save-format work cites its source (engine source, a ground-truth save, a pinned commit), and data tables record where they come from.
+5. **Evidence.** Save-format work cites its source (engine source, a real save used for validation, a pinned commit), and data tables record where they come from.
 
 ## Pull requests
 

@@ -22,7 +22,7 @@ Open it from **Dex Autopilot** on Home.
 ## The four steps
 
 1. **Where**: where the living dex goes, normal or shiny, species only or every form.
-2. **Review**: the plan, computed in memory (a dry run).
+2. **Review**: the plan, prepared without writing anything.
 3. **Apply**: one restore point and one write per game touched. All or nothing.
 4. **Done**: the result and what is still missing.
 

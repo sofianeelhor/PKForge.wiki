@@ -43,7 +43,7 @@ When a newer release exists, PKForge offers it when you reach Home: **Yes** down
 
 ## 5. Controls
 
-PKForge works fully with a gamepad and fully with touch. The footer at the bottom of every screen always shows what each button does right now.
+PKForge works with a gamepad and with touch. The footer at the bottom of every screen always shows what each button does right now.
 
 | Button | Most of the time |
 |---|---|

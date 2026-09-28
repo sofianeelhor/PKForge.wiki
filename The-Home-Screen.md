@@ -14,7 +14,7 @@
 
 Select a cartridge and press **A**. If the cartridge holds several saves, PKForge asks which one.
 
-**Same-save editions.** FireRed / LeafGreen, Ruby / Sapphire and Diamond / Pearl write exactly the same file, so PKForge cannot tell them apart. The first time you open one, it asks which version it is (or *Decide later*). You can change the answer from the game's menu.
+**Same-save editions.** FireRed / LeafGreen, Ruby / Sapphire and Diamond / Pearl write the same file, so PKForge cannot tell them apart. The first time you open one, it asks which version it is (or *Decide later*). You can change the answer from the game's menu.
 
 ## Editing a cartridge
 

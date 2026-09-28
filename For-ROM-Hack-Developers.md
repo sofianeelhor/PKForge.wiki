@@ -51,7 +51,7 @@ Party and box structure size, encryption (plaintext or the official XOR), substr
 
 ### 6. ID tables, with names
 
-Species (including form slots), moves, items and abilities, as the IDs stored in the save plus their English names. Source files or a generator are ideal: GS Chronicles' tables are produced by a script pinned to an exact commit of the hack's source, so they can be regenerated deterministically.
+Species (including form slots), moves, items and abilities, as the IDs stored in the save plus their English names. Source files or a generator are ideal: GS Chronicles' tables are produced by a script pinned to an exact commit of the hack's source, so they can be regenerated identically.
 
 *Why:* names drive the UI, and matching names to official species is what gives your Pokémon their sprites, stats and a correct `.pk3` export.
 
@@ -89,7 +89,7 @@ Any change to the character table. By default the Gen 3 table is assumed for GBA
 
 Saves at several points: a fresh save, mid-game, and a late save with **full boxes (every box, including extra ones), a full bag, a filled Pokédex and custom forms**. One per version you want supported.
 
-*Why:* they become ground-truth tests: PKForge must read them, edit them and re-read them unchanged. They stay on the maintainer's machine and are **never published**.
+*Why:* they are used for validation tests: PKForge must read them, edit them and re-read them unchanged. They stay on the maintainer's machine and are **never published**.
 
 ### 15. Versioning
 

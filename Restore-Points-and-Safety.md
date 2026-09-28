@@ -6,7 +6,7 @@ PKForge writes directly into your emulator's save file. A write either completes
 
 <p align="center"><img src="images/diagram-write-safety.png" alt="What happens when PKForge writes" width="920" /></p>
 
-1. If nothing actually changed, nothing is written.
+1. If nothing changed, nothing is written.
 2. The engine re-reads the new save and checks it is valid.
 3. Saves that could be damaged are refused: unsupported ROM hacks and unknown layouts open read-only (see [ROM hacks](ROM-Hacks#unsupported-hacks)).
 4. Only the slots you edited may differ from the original. Anything else changing stops the write.
@@ -14,7 +14,7 @@ PKForge writes directly into your emulator's save file. A write either completes
 
 When a check fails, the message says so and the original file is left as it was.
 
-The container your emulator uses is kept exactly as it was: RetroArch's compressed `.srm`, emulator padding at the end of GBA saves, DeSmuME footers on DS saves, GameCube `.gci` headers.
+The container your emulator uses is kept as it was: RetroArch's compressed `.srm`, emulator padding at the end of GBA saves, DeSmuME footers on DS saves, GameCube `.gci` headers.
 
 ## Restore points
 

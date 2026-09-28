@@ -64,4 +64,4 @@ Android does not allow picking the top of your storage or the `Download` folder 
 | `states` / `StateSaves` | Nothing found: save states are not supported | The battery save folder |
 | A single game's folder deep inside `nand` | Works for that game only | Eden's top folder, to get every game |
 
-Still stuck? **Settings > Misc > Scan report** shows exactly what PKForge saw in the folder.
+Still stuck? **Settings > Misc > Scan report** shows what PKForge saw in the folder.

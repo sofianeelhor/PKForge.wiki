@@ -78,7 +78,7 @@ If a link finds nothing, the folder still stays linked and PKForge tells you whe
 3. **The file is not a Pokémon save.** Files that look like saves but do not read as one are counted as *rejected* in the scan report.
 4. **Android hides the folder.** Some emulators keep saves in `Android/data/...`, which newer Android versions do not show in the picker. Export the save from the emulator and use [Single save file](Single-Save-File).
 
-**Settings > Misc > Scan report** shows exactly what was scanned, accepted and rejected, and why. You can copy it and send it to us on [Discord](https://discord.gg/bMtzZmTDfu).
+**Settings > Misc > Scan report** shows what was scanned, accepted and rejected, and why. You can copy it and send it to us on [Discord](https://discord.gg/bMtzZmTDfu).
 
 To remove a link: **Settings > Manage linked storage > Unlink**. Your files stay on the device.
 
