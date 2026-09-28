@@ -1,0 +1,48 @@
+**[Home](Home)**
+
+**Getting started**
+- [Getting Started](Getting-Started)
+- [Linking your emulator](Linking-Your-Emulator)
+- [The Home screen](The-Home-Screen)
+- [Supported games](Supported-Games)
+
+**Emulators**
+- [RetroArch](RetroArch)
+- [Pizza Boy A / C](Pizza-Boy)
+- [Linkboy](Linkboy)
+- [melonDS](melonDS)
+- [DraStic](DraStic)
+- [Dolphin](Dolphin)
+- [Azahar / Lime3DS](Azahar-and-Lime3DS)
+- [Citra MMJ](Citra-MMJ)
+- [Eden](Eden)
+- [Other emulators](Other-Emulators)
+- [Single save file](Single-Save-File)
+
+**Editing a save**
+- [The box view](The-Box-View)
+- [Editing a Pokémon](Editing-a-Pokemon)
+- [Creating Pokémon](Creating-Pokemon)
+- [Legality](Legality)
+- [Save data editors](Save-Data-Editors)
+- [Storage tools](Storage-Tools)
+
+**Collection**
+- [The Bank](The-Bank)
+- [Moving Pokémon between games](Transfers)
+- [Mystery Gift & events](Mystery-Gift-and-Events)
+- [Living Dex Autopilot](Living-Dex-Autopilot)
+- [Poképark](Pokepark)
+
+**The app**
+- [Restore points & safety](Restore-Points-and-Safety)
+- [Settings](Settings)
+- [Controls & dual screens](Controls-and-Dual-Screens)
+- [ROM hacks](ROM-Hacks)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+
+**Developers**
+- [For ROM hack developers](For-ROM-Hack-Developers)
+- [Contributing](Contributing)
+- [Credits](Credits)

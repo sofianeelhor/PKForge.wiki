@@ -1,0 +1,65 @@
+# Contributing
+
+PKForge is a GPLv3 .NET MAUI Android app. Contributions are welcome: code, data for ROM hacks, translations of game data, bug reports with logs.
+
+## Get the code
+
+```bash
+git clone --recurse-submodules https://github.com/sofianeelhor/PKForge.git
+```
+
+Two submodules come with it:
+
+| Path | What |
+|---|---|
+| `external/PKHeX` | PKForge's fork of PKHeX.Core, [sofianeelhor/PKForge-PKHeX](https://github.com/sofianeelhor/PKForge-PKHeX). It only carries what PKHeX cannot: save formats and data for games PKHeX does not know (Luminescent Platinum, Compass), one `pkforge/*` branch per change. |
+| `external/PKHeX-Plugins` | The Auto Legality Mod sources, compiled in-process by `src/PKForge.AutoMod` against the pinned PKHeX.Core so the two can never drift. |
+
+## Build and test
+
+Requirements: the .NET 10 SDK with the MAUI Android workload, and the Android SDK.
+
+```bash
+dotnet test tests/PKForge.Engine.Tests
+dotnet test tests/PKForge.Domain.Tests
+dotnet build src/PKForge.App/PKForge.App.csproj -f net10.0-android
+dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release -o dist/
+```
+
+- Warnings are errors everywhere. A raw `&` or `<` in a `///` comment breaks the build.
+- Debug builds use Fast Deployment and do not run from a plain `adb install`; use a Release build for on-device testing.
+- The UI chrome can be previewed off-device: `dotnet run --project tools/ChromePreview` renders every component to PNG.
+- Tests that need real saves read them from `.local-testdata/` and are skipped when the file is absent. Save files are never committed.
+
+## Architecture
+
+<p align="center"><img src="images/diagram-architecture.png" alt="Project architecture" width="920" /></p>
+
+| Project | Role |
+|---|---|
+| `PKForge.App` | The MAUI Android app: pages, view models, services, controller routing, the second screen. Never touches PKHeX directly. |
+| `PKForge.Chrome` | The DS / PKSM-style drawing kit the UI is built from. |
+| `PKForge.Engine` | PKHeX adapters and format detection. `SaveEngine` opens bytes into an `ISaveEngineSession`; ROM hack sessions live here too. |
+| `PKForge.Infrastructure` | Android folder access, per-emulator save discovery, the Bank store, restore points, the safe writer. |
+| `PKForge.Domain` | Interfaces and records shared by all projects. No PKHeX. |
+| `PKForge.AutoMod` | Builds the Auto Legality Mod against the pinned PKHeX.Core. |
+| `tools/` | Generators and previews: data tables, sprite packs, event archives, dex facts. |
+
+## Rules the codebase keeps
+
+1. **Data safety comes first.** Every write is validate → restore point → write, bulk operations included. An invalid candidate means no backup and no write, and tests cover it.
+2. **Offline first.** Assets are bundled or cached; the app works without a network.
+3. **Layering.** Domain → Engine → Infrastructure → App. Game-specific behaviour lives in the Engine, not in the fork.
+4. **Never ship secrets.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
+5. **Evidence.** Save-format work cites its source (engine source, a ground-truth save, a pinned commit), and data tables record where they come from.
+
+## Pull requests
+
+- Branch from `dev`; `main` only receives releases.
+- Keep one change per pull request, with tests for engine changes.
+- Commit subjects use a short prefix: `feat:`, `fix:`, `docs:`, `release:`.
+- Describe how you verified the change: tests run, device tested, saves used.
+
+## Reporting bugs
+
+Use **Settings → Misc → Share logs** and attach the zip to a [GitHub issue](https://github.com/sofianeelhor/PKForge/issues) or send it on [Discord](https://discord.gg/bMtzZmTDfu), with the steps that led to the problem and your device.
