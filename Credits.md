@@ -20,7 +20,7 @@ The PKForge logo and several of the app's assets are by [**spritedmistery**](htt
 - **Luminescent Platinum**: personal table, form data and custom form icons by **Team Lumi**, provided by [**BlupBlurp**](https://github.com/BlupBlurp); BDSP-style box icons from [bdsp-shiny-icons](https://github.com/BlupBlurp/bdsp-shiny-icons) by Team Luminescent (MIT).
 - **Pokémon Unbound**: tables from the [PUSE](https://github.com/Zannael/PUSE) project (MIT).
 - **Radical Red**: tables from [Rad-Red-4.1-Team-Exporter](https://github.com/eliyahu1702/Rad-Red-4.1-Team-Exporter).
-- **GS Chronicles**: tables generated from [GS-Chronicles-Engine](https://github.com/G0LD/GS-Chronicles-Engine), used with the permission of **G0LD** (CFRU terms, non-commercial).
+- **GS Chronicles**: tables generated from [GS-Chronicles-Engine](https://github.com/G0LD/GS-Chronicles-Engine), by **G0LD** (CFRU terms, non-commercial).
 
 ## Fonts
 
