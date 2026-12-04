@@ -4,7 +4,7 @@
 
 ---
 
-PKForge opens the save files your emulators already write, lets you edit and move your Pokémon, and keeps a restore point before every change. This wiki explains every screen, how to link each emulator, and how ROM hack developers can get their game supported. It is written for **version 3.2.2**.
+PKForge opens the save files your emulators already write, lets you edit and move your Pokémon, and keeps a restore point before every change. This wiki explains every screen, how to link each emulator, and how ROM hack developers can get their game supported.**.
 
 <p align="center"><img src="images/home.png" alt="The PKForge home screen" width="900" /></p>
 
