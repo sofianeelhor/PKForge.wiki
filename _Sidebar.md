@@ -11,12 +11,15 @@
 - [RetroArch](RetroArch)
 - [Pizza Boy A / C](Pizza-Boy)
 - [Linkboy](Linkboy)
+- [My Boy! / My OldBoy!](My-Boy)
+- [PokeDaisy](PokeDaisy)
 - [melonDS](melonDS)
 - [DraStic](DraStic)
 - [Dolphin](Dolphin)
 - [Azahar / Lime3DS](Azahar-and-Lime3DS)
 - [Citra MMJ](Citra-MMJ)
 - [Eden](Eden)
+- [Afterplay](Afterplay)
 - [Other emulators](Other-Emulators)
 - [Single save file](Single-Save-File)
 
@@ -27,16 +30,27 @@
 - [Legality](Legality)
 - [Save data editors](Save-Data-Editors)
 - [Storage tools](Storage-Tools)
+- [Battle tools](Battle-Tools)
 
 **Collection**
 - [The Bank](The-Bank)
+- [Item Bank](Item-Bank)
 - [Moving Pokémon between games](Transfers)
 - [Mystery Gift & events](Mystery-Gift-and-Events)
 - [Living Dex Autopilot](Living-Dex-Autopilot)
+
+**Play**
 - [Poképark](Pokepark)
+- [Pokéwalker](Pokewalker)
+- [Home-screen widgets](Widgets)
+- [Achievements & color schemes](Achievements-and-Color-Schemes)
+
+**Your saves**
+- [Saves & museum](Saves-and-Museum)
+- [Restore points & safety](Restore-Points-and-Safety)
+- [Backups & new device](Backups-and-New-Device)
 
 **The app**
-- [Restore points & safety](Restore-Points-and-Safety)
 - [Settings](Settings)
 - [Controls & dual screens](Controls-and-Dual-Screens)
 - [ROM hacks](ROM-Hacks)

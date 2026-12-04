@@ -23,6 +23,8 @@ The picker opens on the last folder you visited. Tap **☰** at the top left to 
 | RetroArch | **your device**, not the RetroArch entry | `RetroArch` or `RetroArch/saves` |
 | Citra MMJ | its **Citra MMJ** entry | `citra-emu` |
 | Azahar / Lime3DS | **your device** | the user folder chosen in the emulator's setup (it contains `sdmc`) |
+| My Boy! / My OldBoy! | **your device** | `MyBoy` / `MyOldBoy` |
+| PokeDaisy | **your device** | the save folder chosen in its setup |
 | melonDS, Pizza Boy, Linkboy | **your device** | the folder with the `.sav` files |
 
 ## Eden: use its entry
@@ -64,4 +66,4 @@ Android does not allow picking the top of your storage or the `Download` folder 
 | `states` / `StateSaves` | Nothing found: save states are not supported | The battery save folder |
 | A single game's folder deep inside `nand` | Works for that game only | Eden's top folder, to get every game |
 
-Still stuck? **Settings > Misc > Scan report** shows what PKForge saw in the folder.
+Still stuck? **Settings > Games and folders > Scan report** shows what PKForge saw in the folder.

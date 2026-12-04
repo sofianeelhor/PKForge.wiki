@@ -1,6 +1,6 @@
 # Contributing
 
-PKForge is a GPLv3 .NET MAUI Android app. Contributions are welcome: code, data for ROM hacks, translations of game data, bug reports with logs.
+PKForge is a GPLv3 .NET MAUI Android app. Contributions are welcome: code, data for ROM hacks, bug reports with logs.
 
 ## Get the code
 
@@ -55,11 +55,12 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 
 ## Pull requests
 
-- Branch from `dev`; `main` only receives releases.
-- Keep one change per pull request, with tests for engine changes.
+- Branch from `main`.
+- Open an issue before a big change, so we agree on it before you write it.
+- Keep one change per pull request, with tests for engine changes. Small ones are read first.
 - Commit subjects use a short prefix: `feat:`, `fix:`, `docs:`, `release:`.
 - Describe how you verified the change: tests run, device tested, saves used.
 
 ## Reporting bugs
 
-Use **Settings > Misc > Share logs** and attach the zip to a [GitHub issue](https://github.com/sofianeelhor/PKForge/issues) or send it on [Discord](https://discord.gg/bMtzZmTDfu), with the steps that led to the problem and your device.
+[Open an issue](https://github.com/sofianeelhor/PKForge/issues/new/choose) and pick the form that fits: a bug, a save that is not found, a ROM hack, or an idea. For a bug, attach the zip from **Settings > Help and about > Share logs** and say exactly what you did. The more detailed a report is, the faster it gets fixed.

@@ -4,11 +4,11 @@ PKForge does not run inside your emulator and does not need root. It reads the *
 
 <p align="center"><img src="images/diagram-linking.png" alt="How linking works" width="920" /></p>
 
-A linked folder is called a *storage unit*. It stays linked across restarts, and every Pokémon save found inside it appears on the Home shelf.
+A linked folder is called a *storage unit*. It stays linked across restarts, and every Pokémon save found inside it appears on the Home shelf. Backup copies go to **Settings > Games and folders > Hidden saves** instead.
 
 ## The steps
 
-**1.** On Home press **Y (Link)**, or open **Settings > Link an emulator**. Choose the platform:
+**1.** On Home press **Y (Link)**, or open **Settings > Games and folders > Link an emulator**. Choose the platform:
 
 <p align="center"><img src="images/link-platforms.png" alt="Choose a platform" width="720" /></p>
 
@@ -46,8 +46,12 @@ Your games are now on the Home shelf.
 | GB / GBC | RetroArch | `RetroArch/saves` (or the whole RetroArch folder) | `.srm` | [RetroArch](RetroArch) |
 | GB / GBC | Pizza Boy C | the folder holding its `.sav` battery saves | `.sav` | [Pizza Boy](Pizza-Boy) |
 | GB / GBC, GBA | Linkboy | its saves folder | battery saves | [Linkboy](Linkboy) |
+| GB / GBC | My OldBoy! | `MyOldBoy` or `MyOldBoy/save` | `.sav` | [My Boy! / My OldBoy!](My-Boy) |
 | GBA | RetroArch | `RetroArch/saves` | `.srm` | [RetroArch](RetroArch) |
 | GBA | Pizza Boy A | the folder holding its `.sav` battery saves | `.sav` | [Pizza Boy](Pizza-Boy) |
+| GBA | My Boy! | `MyBoy` or `MyBoy/save` | `.sav` | [My Boy! / My OldBoy!](My-Boy) |
+| GB / GBC, GBA, DS | PokeDaisy | the save folder chosen in its setup | `.sav`, `.srm` | [PokeDaisy](PokeDaisy) |
+| GB / GBC, GBA, DS | Afterplay | no folder: the save you exported from it | one file | [Afterplay](Afterplay) |
 | DS | melonDS | next to your ROMs, or melonDS's save folder | `.sav` | [melonDS](melonDS) |
 | DS | DraStic | `DraStic/backup` | `.dsv` | [DraStic](DraStic) |
 | DS | RetroArch | `RetroArch/saves` | `.srm` | [RetroArch](RetroArch) |
@@ -61,10 +65,10 @@ Not in the list? See [Other emulators](Other-Emulators) and [Single save file](S
 ## How PKForge finds your saves
 
 - **The game is detected from the file's content**, not its name or extension. Renaming a file never changes which game PKForge thinks it is.
-- File names only act as a quick first filter: files ending in `.sav .srm .bin .dat .gci .dsv .bak .main`, or with no extension, are read. Empty files and files larger than 32 MB are skipped.
+- File names only act as a quick first filter. For the GB, GBA and DS emulators, files ending in `.sav .srm .bin .dat .gci .dsv .bak .main`, or with no extension, are read. Dolphin looks for `.gci`, and the 3DS and Switch emulators for their own files. Empty files and files larger than 32 MB are skipped.
 - Folders that never hold battery saves are skipped to keep scans fast: `states`, `cheats`, `config`, `cores`, `shaders`, `screenshots`, `thumbnails`, `system`, `playlists` and similar. RetroArch's `roms` folder is skipped too.
 - **Save states are never read.** PKForge edits the battery save (the in-game save), which is what the game loads when it boots normally.
-- A scan runs once each time PKForge starts. After adding new saves, use **Settings > Misc > Rescan games**.
+- A scan runs once each time PKForge starts. After adding new saves, use **Settings > Games and folders > Rescan games**.
 
 ## "No saves found"
 
@@ -73,14 +77,16 @@ Not in the list? See [Other emulators](Other-Emulators) and [Single save file](S
 If a link finds nothing, the folder still stays linked and PKForge tells you where to point instead. The usual causes:
 
 1. **Wrong folder.** See [Choosing the right folder](Choosing-the-Right-Folder).
-1. **Wrong level of folder.** Pick the folder that *contains* the saves (or its parent), not a file and not an unrelated folder.
-2. **The emulator keeps saves elsewhere.** Many emulators have a "save folder" setting. Check it and link that folder.
-3. **The file is not a Pokémon save.** Files that look like saves but do not read as one are counted as *rejected* in the scan report.
-4. **Android hides the folder.** Some emulators keep saves in `Android/data/...`, which newer Android versions do not show in the picker. Export the save from the emulator and use [Single save file](Single-Save-File).
+2. **Wrong level of folder.** Pick the folder that *contains* the saves (or its parent), not a file and not an unrelated folder.
+3. **The emulator keeps saves elsewhere.** Many emulators have a "save folder" setting. Check it and link that folder.
+4. **The file is not a Pokémon save.** Files that look like saves but do not read as one are counted as *rejected* in the scan report.
+5. **Android hides the folder.** Some emulators keep saves in `Android/data/...`, which newer Android versions do not show in the picker. Export the save from the emulator and use [Single save file](Single-Save-File).
 
-**Settings > Misc > Scan report** shows what was scanned, accepted and rejected, and why. You can copy it and send it to us on [Discord](https://discord.gg/bMtzZmTDfu).
+**Settings > Games and folders > Scan report** shows what was scanned, accepted and rejected, and why. If you are still stuck, copy it and [open a *save not found* issue](https://github.com/sofianeelhor/PKForge/issues/new/choose).
 
-To remove a link: **Settings > Manage linked storage > Unlink**. Your files stay on the device.
+<p align="center"><img src="images/scan-report.png" alt="The scan report" width="720" /></p>
+
+To remove a link: **Settings > Games and folders > Manage linked storage > Unlink**. Your files stay on the device.
 
 ## Emulated consoles (3DS, Switch)
 

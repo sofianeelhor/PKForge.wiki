@@ -13,13 +13,16 @@ PKHeX is a desktop program. Getting it to run properly on an Android handheld is
 PKForge uses PKHeX.Core, the engine inside PKHeX, and keeps a small fork of it for save formats PKHeX does not cover (Luminescent Platinum, Compass). Everything else (the app, the Bank, emulator linking, the ROM hack engines) is PKForge's own code. None of it would exist without PKHeX: we are deeply grateful to Kaphotics and to everyone who has contributed to PKHeX over the years.
 
 **Can you add my favourite ROM hack?**
-Ask nicely on [Discord](https://discord.gg/bMtzZmTDfu) or in a GitHub issue and it will be considered. Supporting a hack takes real work for each one (its save format, its data, tests with real saves), so not every hack can be covered. Priority goes to popular, actively played hacks, especially when their developers can share the details listed in [For ROM hack developers](For-ROM-Hack-Developers). A small FireRed edit that three people play is unlikely to make the cut.
+Ask with the [ROM hack form](https://github.com/sofianeelhor/PKForge/issues/new/choose): one hack per issue, with its version and a zipped save. Supporting a hack takes real work for each one (its save format, its data, tests with real saves), so not every hack can be covered. Priority goes to popular, actively played hacks, especially when their developers can share the details listed in [For ROM hack developers](For-ROM-Hack-Developers). A small FireRed edit that three people play is unlikely to make the cut, and hacks with mostly made-up Pokémon are not planned.
+
+**Is PKForge on iPhone, PC or the 3DS?**
+No, Android only.
 
 **Do I need root?**
 No. PKForge only reads folders you grant it through Android's own folder picker.
 
 **Does it need internet?**
-No. Editing, legalizing, the event database and the Bank all work offline. Only update checks, the optional sprite pack and the Community boxes use the network.
+No. Editing, legalizing, the event database and the Bank all work offline. Only these use the network: update checks, the sprite packs, pictures of Pokémon you have not downloaded yet, the Community boxes, the Poképark's sprites, cries, item pictures and descriptions, and the Poképark's real weather if you turn it on.
 
 **Can it damage my save?**
 Every write goes through validation and is preceded by a restore point, and risky saves open read-only. Follow the one rule (save in game and close the emulator before editing, never load an old save state after) and keep your own copies of important saves. See [Restore points & safety](Restore-Points-and-Safety).
@@ -34,19 +37,19 @@ No. PKForge edits the in-game (battery) save. Save states are never read or writ
 Yes, both ways, with a preview of every change first. See [Moving Pokémon between games](Transfers).
 
 **Where is my Bank stored? Can I back it up?**
-In PKForge's private storage. Back it up with **Bank > Export > Folder of .pk files**. Uninstalling PKForge deletes the Bank.
+In PKForge's private storage. Uninstalling PKForge deletes it, so keep a copy: export all your data, or let PKForge sync it to a folder. See [Backups & new device](Backups-and-New-Device).
 
 **Does it work on phones, or only handhelds?**
-Any 64-bit ARM Android device. On dual-screen handhelds, PKForge also uses the second screen.
+Any 64-bit ARM Android device, in landscape, by touch or with a gamepad. On dual-screen handhelds, PKForge also uses the second screen.
 
 **My emulator is not listed.**
 It probably still works: see [Other emulators](Other-Emulators).
 
 **My ROM hack is not supported.**
-It opens read-only with a warning unless it keeps the official save format. Hack developers can help us add it: see [For ROM hack developers](For-ROM-Hack-Developers).
+If it keeps the official save format, it opens as its base game. Otherwise PKForge warns you and opens it read-only. See [ROM hacks](ROM-Hacks).
 
 **Can I back up my saves automatically, or to the cloud?**
-Not yet. In the meantime, a sync app (Google Drive, OneDrive, Syncthing, FolderSync…) can keep your emulator's save folder backed up; PKForge works on the same folder.
+PKForge takes a restore point before each write, and its [PKForge folder](Backups-and-New-Device#the-pkforge-folder) keeps your Bank and your pinned restore points where you want. For the cloud, point a sync app (Google Drive, OneDrive, Syncthing, FolderSync…) at that folder and at your emulator's save folder.
 
 **How do I report a bug?**
-**Settings > Misc > Share logs**, then post the zip on [Discord](https://discord.gg/bMtzZmTDfu) with what you were doing.
+[Open a bug report](https://github.com/sofianeelhor/PKForge/issues/new/choose) with the zip from **Settings > Help and about > Share logs** and exactly what you did. The more detailed it is, the faster it gets fixed. There is also [Discord](https://discord.gg/bMtzZmTDfu).

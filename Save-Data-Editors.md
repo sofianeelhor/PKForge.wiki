@@ -2,73 +2,98 @@
 
 In a save, press **Y (Save data)**:
 
-<p align="center"><img src="images/save-data-menu.png" alt="Save data menu" width="720" /></p>
+<p align="center"><img src="images/save-data-menu.png" alt="Save data" width="720" /></p>
 
-Every change made here goes through the same safety path as everything else: a restore point first, then the write. Entries that do not apply to the open game are hidden.
+Every change made here goes through the same safety path as everything else: a restore point first, then the write. What the open game does not have is not shown, so this menu changes from one game to the next.
 
-## Trainer card
+## Trainer
+
+### Trainer card
 
 <p align="center"><img src="images/trainer-card.png" alt="Trainer card" width="720" /></p>
 
-Name, TID, SID, money and gender. Read-only in [Hardcore mode](Legality#hardcore-mode).
+Name, trainer, ID, secret ID, money, play time, badges, and what the game has on top (Battle Points, Game Corner coins, League Points…). Read-only in [Hardcore mode](Legality#hardcore-mode).
 
-## Bag & items
-
-<p align="center"><img src="images/bag.png" alt="Bag" width="720" /></p>
-
-Every pouch (**L / R** or the arrows switch pouch). **Left / Right** adjust a quantity, **A** types an exact count, **+ Add item** adds one. The game's own limits apply.
-
-**Item presets** save the current bag as a preset and apply it to other saves of the same generation later: *Save current bag as preset*, then *My item presets* to apply, update, rename or delete. PKForge also includes ready-made presets.
-
-In Sun / Moon / Ultra Sun / Ultra Moon the bag entry also opens **Poké Beans** (Poké Pelago). In Brilliant Diamond / Shining Pearl, **Grand Underground** edits the underground items.
-
-## Pokédex
+### Pokédex
 
 <p align="center"><img src="images/pokedex-editor.png" alt="Pokédex editor" width="720" /></p>
 
-The Pokédex laid out like a PC box. **A** cycles a species between unseen, seen and caught, **Y** selects all the gaps, **L / R** turn pages, search at the top. Changes are staged and written when you leave with **B (Done)**.
+**A** cycles a species between unseen, seen and caught. **L / R** changes generation, **Y** filters, and **X** has the actions for many at once. **How to get this one** says where a species can be caught. Changes are written when you leave with **B (Done)**.
 
-## Trainer records · Fashion
+### Others
 
-**Trainer records** shows the game's record counters (read-only). **Fashion** unlocks the legal wardrobe; it is available for Sword and Shield.
+| Tile | Games | What it does |
+|---|---|---|
+| **Hall of Fame** | Gen 1, 3, 6, 7 | See, add or remove Champion teams. |
+| **Records** | Depends on the game | The game's own counters. Read-only. |
+| **Fashion** | X / Y, Sword / Shield | Unlocks every outfit the save can legally own. |
+| **Training** | Gen 6 | Super Training: bags, regimens and best times. |
+| **Plaza** | Gen 7 | Festival Plaza: coins, rank, rewards and facilities. |
+| **Compass** | Pokémon Compass | Exp share, level cap and more. |
 
-## Byte manipulation
+## Items
 
-A hex editor over the whole save: 16 bytes per row with ASCII, **L / R** pages, **Y** jumps to an offset. Changed bytes are highlighted until written. It works on every save, ROM hacks included. For experts only.
+### Bag
 
-## Event flags
+<p align="center"><img src="images/bag.png" alt="Bag" width="720" /></p>
 
-<p align="center"><img src="images/event-flags.png" alt="Event flags" width="720" /></p>
+**Left / Right** changes pouch, **Y** adds an item and **A** opens the item under the cursor: its count, **Fill to the max**, **Remove**, or **To the Item Bank** to take it to another game (see [Item Bank](Item-Bank)). The game's own limits apply.
 
-Story and event flags with their labels, grouped in sections (**L / R**), searchable by label or number, with *Unlabeled* and *Changed* filters. Available for Gen 1, Gen 2, Gen 3–7, Let's Go and Brilliant Diamond / Shining Pearl.
+**X (Presets)** saves the bag as a preset you can apply to another save of the same generation. PKForge also has ready-made ones.
 
-## Wonder cards
+### Others
 
-<p align="center"><img src="images/wonder-cards-menu.png" alt="Wonder cards" width="720" /></p>
+| Tile | Games | What it does |
+|---|---|---|
+| **Poké Beans** | Gen 7 | For Poké Pelago. |
+| **Poffins** | Diamond / Pearl / Platinum, Brilliant Diamond / Shining Pearl | Flavors and smoothness; fill or empty the case. |
+| **Pokéblocks** | Ruby / Sapphire / Emerald, Omega Ruby / Alpha Sapphire | Each kind with its count; fill or empty the case. |
+| **Underground** | Diamond / Pearl / Platinum | Goods, traps, treasures, spheres and records. |
+| **Underground** (Grand) | Brilliant Diamond / Shining Pearl | Spheres, statues and more. |
 
-- **Event gallery**: browse and inject Mystery Gifts. See [Mystery Gift & events](Mystery-Gift-and-Events).
-- **In-save inbox**: the gifts already in the save (read-only).
-- **Key item events**: tickets and event items (below).
-- **Save blocks**: Sword / Shield, Legends: Arceus and Scarlet / Violet store settings as blocks; flip on/off blocks and edit single values.
+## World
 
-## World & events
+### Encounters
 
-<p align="center"><img src="images/world-events.png" alt="World & events" width="720" /></p>
-
-Game-specific world editors. Only the ones for the open game appear.
+<p align="center"><img src="images/world-events.png" alt="World and events of HeartGold" width="720" /></p>
 
 | Editor | Games | What it does |
 |---|---|---|
-| **Clock repair** | Ruby, Sapphire, Emerald | Fixes the dead-battery clock problem so berries and time events work again. |
-| **Roaming legendaries** | Gen 3 to X / Y | Where the roamer is, legal rerolls, shiny by seed search. |
-| **Re-arm one-time encounters** | Gen 1, Crystal (GS Ball) | Bring back a static legendary or gift you already used. |
-| **Entralink & Dream World** | Black, White, Black 2, White 2 | Entree Forest, Pass Powers, Funfest missions (B2W2). |
-| **Apricorn Box · Pokéwalker** | HeartGold, SoulSilver | Fill or empty the Apricorn Box; set Pokéwalker steps and watts, lock or unlock courses (with what each course gives). |
-| **Honey trees** | Diamond, Pearl, Platinum | Slather trees and choose their encounter. Shows the four trees where Munchlax can appear for your trainer ID. |
-| **Key item events** | Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Omega Ruby, Alpha Sapphire, Crystal | Eon / Aurora / Mystic Tickets, Old Sea Map, Member Card, Oak's Letter, Azure Flute, Secret Key, Enigma Stone, Liberty Pass, GS Ball. |
+| **Clock repair** | Ruby, Sapphire, Emerald | Fixes the dead battery problem, so berries and time events work again. |
+| **Roaming legendaries** | Gen 3, Gen 4, Black / White, X / Y | Species, IVs, PID and shininess of the ones roaming now. |
+| **Re-arm one-time encounters** | Gen 1, Crystal (GS Ball) | Brings back a legendary or a gift you already used. |
+| **Entralink & Dream World** | Black, White, Black 2, White 2 | Entree Forest, Pass Powers, Black City and White Forest, Funfest missions. |
+| **Apricorn Box** | HeartGold, SoulSilver | Apricorns for Kurt's balls. |
 
-## Export modified save · Restore points · Close save
+### Others
 
-- **Export modified save** shares a copy of the save file.
-- **Restore points** lists the backups. See [Restore points & safety](Restore-Points-and-Safety).
-- **Close save** returns to Home.
+| Tile | Games | What it does |
+|---|---|---|
+| **Honey** | Diamond / Pearl / Platinum | What is in each tree, and the four Munchlax trees of your trainer. |
+| **Pokéwalker** | HeartGold / SoulSilver | Steps, watts, courses and the Pokémon on a stroll. To walk for real, see [Pokéwalker](Pokewalker). |
+| **Pal Park** | Gen 4 | The six Pokémon from a GBA game, and the once-a-day lock. |
+| **Raids** | Sword / Shield, Scarlet / Violet | Max Raid dens and Tera raids: activate, clear, catch 7-stars again. |
+| **Cells** | Gen 7 | Zygarde Cells: collect them all or put them back. |
+| **Flags** | All, except Colosseum and XD | Story and event switches, with their labels. |
+| **Gift gallery** | Gen 4 to 9 | Receive a Mystery Gift. See [Mystery Gift & events](Mystery-Gift-and-Events). |
+| **Stored gifts** | Gen 4 to 7, Let's Go | The gifts in the save: add one from the gallery or a file, delete one, or receive it again. |
+| **Tickets** | See [Tickets](Mystery-Gift-and-Events#tickets) | Eon Ticket, Old Sea Map, Member Card and the like. |
+| **e-Reader** | Ruby / Sapphire / Emerald, FireRed / LeafGreen | Its berry and its Battle trainer. |
+
+<p align="center"><img src="images/palpark.png" alt="Pal Park" width="720" /></p>
+
+> [!WARNING]
+> Turning story flags on or off can block your adventure. Change one thing at a time, and check in game.
+
+<p align="center"><img src="images/event-flags.png" alt="Story flags" width="720" /></p>
+
+## File
+
+- **Restore**: the restore points. See [Restore points & safety](Restore-Points-and-Safety).
+- **Export**: shares a copy of the save file.
+- **Close**: back to Home.
+
+## Advanced
+
+- **Bytes**: a hex editor over the whole save, ROM hacks included. It is written when you close it. For experts only.
+- **Blocks**: Sword / Shield, Legends: Arceus and Scarlet / Violet store most of their data as blocks. Changes the simple ones, like on/off switches.

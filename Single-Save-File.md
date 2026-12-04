@@ -6,9 +6,9 @@ Open one save file directly, without linking a folder. Useful for exported saves
 
 ## Steps
 
-1. On Home press **X (File)**, or use **Settings > Open a save file**, or **Link > Single save file**.
+1. On Home press **X (File)**, or use **Settings > Games and folders > Open a save file**, or **Link > Single save file**.
 2. Pick the file. Any file type is allowed: the game is detected from the content.
-3. The save opens straight into the box view.
+3. The save opens straight into the box view, and stays on the shelf for next time.
 
 <p align="center"><img src="images/single-file-opened.png" alt="A single file opened" width="720" /></p>
 

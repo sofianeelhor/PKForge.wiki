@@ -1,29 +1,58 @@
 # Mystery Gift & events
 
-PKForge bundles the **full Mystery Gift database** offline: every Wonder Card from past distributions that PKHeX and Project Pokémon's event gallery know, about 4,300 cards.
+PKForge has the **whole Mystery Gift database** offline: every Wonder Card known by PKHeX and Project Pokémon's event gallery, about 4,300 of them.
 
-## The event gallery
+## The gift gallery
 
-In a save: **Y (Save data) > Wonder cards > Event gallery**. Or **+ on an empty slot > From event database**.
+For Gen 4 to 9. In a save: **Y (Save data) > Gift gallery**. Or **+ on an empty slot > From event database**.
 
-<p align="center"><img src="images/dual-event-gallery.png" alt="Event gallery and a Wonder Card" width="920" /></p>
+<p align="center"><img src="images/event-gallery.png" alt="The gift gallery of Platinum" width="720" /></p>
 
-- Filters at the top: **Fits save** (only cards the open game can receive), all gifts, shiny, status, and more; sort and group by year.
-- **X** searches by title, Pokémon, OT or move.
-- **A** opens a card: the Pokémon, its moves, OT and ID, ball, item, met location, distribution date and the languages it existed in (**L / R** switch language).
-- From a card: **Receive** places it in the open box, **To Bank** stores it in the Bank, or export it as a card file or a `.pk` file.
+| Button | What it does |
+|---|---|
+| **A** | Open the card |
+| **X** | Search by title, Pokémon, OT or move |
+| **Y** | Filters. *Fits save* shows only what the open game can receive. |
+| **L / R** | Previous / next section |
+| **+** | Sort |
 
-Injecting events is blocked in [Hardcore mode](Legality#hardcore-mode).
+## A Wonder Card
+
+<p align="center"><img src="images/wonder-card.png" alt="A Wonder Card" width="720" /></p>
+
+The Pokémon with its moves, OT, ball, item and met location, when it was distributed, and in which languages.
+
+- **A** receives it into the open box.
+- **X** sends it to the [Bank](The-Bank).
+- **Y** exports it, as a card file or a `.pk` file.
+
+On a card that gives an item, **A** adds it to the bag.
+
+Not available in [Hardcore mode](Legality#hardcore-mode).
+
+## Gifts in this save
+
+<p align="center"><img src="images/gifts-inbox.png" alt="Gifts in this save" width="720" /></p>
+
+**Save data > Stored gifts** (Gen 4 to 7, Let's Go) shows the cards the save already holds. Add one from the gallery or from a file, delete one, or clear its *received* flag so the game gives it again.
+
+## Tickets
+
+**Save data > Tickets** turns an event on or off, as the real distribution did: the item goes to the bag, and the game opens the way there. In Crystal, you collect the GS Ball at the Goldenrod Pokémon Center.
+
+| Game | Items |
+|---|---|
+| Crystal | GS Ball |
+| Ruby, Sapphire | Eon Ticket |
+| Emerald | Eon Ticket, Aurora Ticket, Mystic Ticket, Old Sea Map |
+| FireRed, LeafGreen | Aurora Ticket, Mystic Ticket |
+| Diamond, Pearl, Platinum | Member Card, Oak's Letter, Azure Flute, and the Secret Key in Platinum |
+| HeartGold, SoulSilver | Enigma Stone |
+| Black, White | Liberty Pass |
+| Omega Ruby, Alpha Sapphire | Eon Ticket |
 
 ## The Events tile
 
-<p align="center"><img src="images/events-menu.png" alt="Event database" width="720" /></p>
+<p align="center"><img src="images/events-menu.png" alt="The Events tile" width="720" /></p>
 
-On Home, **Events** opens:
-
-- **Community boxes (RoC's PC)**: browse [ReignOfComputer's RoC's PC](https://github.com/ReignOfComputer/RoCs-PC) collection folder by folder and deposit any box straight into your Bank. This one needs an internet connection.
-- **Wonder cards**: a reminder of where the in-save gallery is.
-
-## Key item events
-
-Tickets and event items (Eon Ticket, Aurora / Mystic Ticket, Old Sea Map, Member Card, Oak's Letter, Azure Flute, Secret Key, Enigma Stone, Liberty Pass, GS Ball) are in **Save data > World & events > Key item events**. See [Save data editors](Save-Data-Editors#world--events).
+On Home, **Events** has **Community boxes (RoC's PC)**: [ReignOfComputer's collection](https://github.com/ReignOfComputer/RoCs-PC), folder by folder, to put straight into your Bank. This one needs the internet.

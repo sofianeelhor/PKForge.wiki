@@ -1,34 +1,66 @@
 # ROM hacks
 
-PKForge supports these ROM hacks with their own data (species, moves, items, forms), so they display and edit correctly:
+PKForge supports these hacks with their own Pokémon, moves and items:
 
-| Hack | Base | Emulator | Notes |
+| Hack | Versions | Bag | Pokédex |
 |---|---|---|---|
-| **Pokémon Unbound** (v2.1.x) | FireRed + CFRU | RetroArch, Linkboy, Pizza Boy A | 25 boxes, the full Unbound species / move / item tables. |
-| **Radical Red** (v4.1) | FireRed + CFRU | RetroArch, Linkboy, Pizza Boy A | 22 boxes, the bag editor, Radical Red's species and items. |
-| **GS Chronicles** | FireRed + CFRU | RetroArch, Linkboy, Pizza Boy A | 25 boxes, GS Chronicles' own Pokédex slots. Tables used with the author's permission. |
-| **Luminescent Platinum** | Brilliant Diamond | Eden | v1.1 and v1.3 saves, custom forms and form icons. |
-| **Pokémon Compass** | Scarlet / Violet | Eden | Compass's own settings editor. |
+| **Pokémon Unbound** | 2.1.x | Yes | No |
+| **Radical Red** | 4.1 | Yes | Yes |
+| **GS Chronicles** | | Yes | Yes |
+| **Soul Gold** | up to 1.2.x | Yes | Yes |
+| **Recharged Yellow** | 1.9, 1.9.7 | Yes | Yes |
+| **Elite Redux** | one version, the others are read-only | Yes | No |
+| **Origin HeartGold** | | Yes | No |
+| **Quetzal** | Alpha 9 | No | No |
+| **Emerald Exceeded** | | No | No |
+| **Fire Red Extended** | 3.5.x | No | No |
+| **Crystal Advance Redux** | | No | No |
+| **Heart & Soul** | 2.0 | No | No |
+| **Emerald Seaglass, Lazarus, Lucid, Emerald Enhanced, Perfect Emerald, Emerald Ex, Team Rocket Edition, Fire Emerald** | | No | No |
+| **Black Pearl** | before 2.1 | No | No |
+| **Other hacks on a standard pokeemerald-expansion** | | No | No |
+| **Luminescent Platinum** | 1.x, 2.x | Yes | Yes |
+| **Pokémon Compass** | | Yes | Yes |
+
+Boxes, party and Pokémon editing work on all of them. *Bag* and *Pokédex* say whether PKForge can edit those too.
 
 <p align="center"><img src="images/dual-unbound.png" alt="An Unbound save with the inspector" width="920" /></p>
 
-## How they are recognised
+The hack is recognized from the save itself, so link your emulator as usual. Luminescent Platinum and Compass run on the Switch: see [Eden](Eden).
 
-The hack is detected from the save itself (Unbound and GS Chronicles by their save signature, Radical Red by its section layout, Luminescent Platinum by its size and header, Compass by a marker in the save). Link the emulator folder as usual.
+## Moving Pokémon in and out
+
+Pokémon from any supported hack can go to the [Bank](The-Bank) and back. They can also be [sent to official games](Transfers), and the other way around, when the Pokémon exists there. The preview shows what has to change first.
+
+A Pokémon or a form that only exists in the hack can stay in the Bank, or go back to that hack.
 
 ## Differences from official games
 
-- **No legality verdict** on Unbound, Radical Red, GS Chronicles and Luminescent Platinum: legality data only exists for official games, so their Pokémon are neither marked legal nor illegal.
-- **No batch tools** on the GBA hacks (Battle prep, Batch editor, Random team…).
-- **Not in the Living Dex Autopilot**, which never touches ROM hack saves.
-- Pokémon can be exported and imported as `.pk3` files on the GBA hacks.
+- **No legality verdict**, except on Compass: legality data only exists for official games, so their Pokémon are neither marked legal nor illegal.
+- **Fewer tools.** What the hack's save does not allow is not shown.
+- **Not in the [Living Dex Autopilot](Living-Dex-Autopilot)**, which never touches ROM hack saves.
+
+## Recognized, but not editable yet
+
+PKForge knows these by name, but their save works in its own way:
+
+- **Read-only:** R.O.W.E., and other versions of Heart & Soul.
+- **Not opened yet:** Luminescent Platinum 3.0 (Re:Lumi), Black Pearl 2.1 and later.
 
 ## Unsupported hacks
 
-Many hacks keep the official save format, and those open as their base game. Others (for example hacks built on pokeemerald-expansion) change the format without saying so. When PKForge sees species it cannot place in the base game, it warns you:
+Many hacks keep the official save format, and open as their base game. On GBA, when PKForge finds Pokémon, items or a save layout the base game cannot have, it warns you:
 
-> **UNSUPPORTED ROM HACK** — This looks like a ROM hack. PKForge detected it but its engine is not built for this game: Pokémon, moves or items may show wrong and editing can damage the save. Continue at your own risk.
+> **UNSUPPORTED ROM HACK** — This looks like a ROM hack PKForge doesn't support. Pokémon, moves or items may show wrong, and editing can damage the save.
 
-You can then **Browse read-only** (nothing can be written) or **Edit at my own risk**. The choice is remembered for that save. Layouts that would certainly be corrupted are always read-only.
+You can then **Browse read-only** or **Edit at my own risk**. The choice is remembered for that save. Layouts that would certainly be corrupted are always read-only.
 
-Want your hack supported? See [For ROM hack developers](For-ROM-Hack-Developers).
+There is no such warning for hacks of other consoles: check your first edit in game, and restore the save if something is wrong.
+
+## Asking for a hack
+
+[Open a ROM hack request](https://github.com/sofianeelhor/PKForge/issues/new/choose), one hack per issue, with its **version** and a **zipped save**. The save is what helps the most: without one, a hack cannot be mapped.
+
+Hacks with mostly made-up Pokémon (fakemon) are not planned.
+
+You make a ROM hack? See [For ROM hack developers](For-ROM-Hack-Developers).

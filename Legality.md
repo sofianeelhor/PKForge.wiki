@@ -14,24 +14,27 @@ The **Moves** page also tells you, move by move, whether it is legal and where i
 |---|---|
 | Editor panel | **Legalize**: finds the closest real, legal version of this Pokémon. |
 | **+** on an illegal Pokémon | **Legalize this one**, **Legalize all illegal**. |
-| Multi-select > Actions | **Legalize selection**. |
-| **X > Legality check** | Checks the whole save: "All N Pokémon are legal", or the list. |
+| Multi-select > Actions | **Legalize selection**, for everything that is marked. |
+| **X > Legality check** | Checks the whole save, lists what is illegal and can repair it. |
 
 *Suggest* buttons (moves, met data, ball, relearn moves) always show a **preview first** with the resulting verdict; you choose **Apply**.
 
-Most ROM hacks have no legality data, so no verdict is shown for them (see [ROM hacks](ROM-Hacks)).
+Legalizing can change the PID, the nature or the IVs. A restore point is taken first.
+
+ROM hacks have no legality data, except Pokémon Compass, so no verdict is shown for them (see [ROM hacks](ROM-Hacks)).
 
 ## HaX mode
 
-**Settings > Misc > HaX mode.** Off by default. With HaX on, pickers offer every option (any ability, any move, species beyond the game's range) instead of only legal ones. Pokémon edited this way show as illegal and may not be accepted by the game or by online services.
+**Settings > Editing and safety > HaX mode.** Off by default. With HaX on, pickers offer every option (any ability, any move, species beyond the game's range) instead of only legal ones. Pokémon edited this way show as illegal and may not be accepted by the game or by online services.
 
 ## Hardcore mode
 
-**Settings > Misc > Hardcore mode.** For challenge runs and RetroAchievements players. In Hardcore:
+**Settings > Editing and safety > Hardcore mode.** For challenge runs and RetroAchievements players. In Hardcore:
 
 - **Allowed:** browsing, organising, moving Pokémon, sending them between games and to or from the Bank (as moves, not copies), restore points, exports.
-- **Blocked:** editing, generating, duplicating, injecting events. Those menu entries are hidden.
-- The status line reads *HARDCORE MODE – data editing is off*.
+- **Blocked:** editing, creating and duplicating Pokémon, injecting events, and changing the bag, the trainer, the Pokédex or the world. Those menu entries are hidden or read-only.
+- The [Dex Autopilot](Living-Dex-Autopilot) is off too, because it evolves Pokémon on the way.
+- The status line reads *Hardcore mode: editing is off*.
 - Restoring a restore point warns you when it would bring back a Pokémon you have since moved away (duplication).
 
 Hardcore wins over HaX when both are on.

@@ -11,9 +11,12 @@ This page describes how ROM hack support is added to PKForge, what information w
 | Your hack's save… | Support lives in | Examples |
 |---|---|---|
 | keeps an **official layout** (same blocks, same Pokémon format), with new data | the **PKForge fork of PKHeX** ([sofianeelhor/PKForge-PKHeX](https://github.com/sofianeelhor/PKForge-PKHeX)): a save type, a personal table, item and form data | Luminescent Platinum (Brilliant Diamond), Compass (Scarlet / Violet) |
-| uses a **custom layout** (CFRU, expansion engines, moved sections, new box storage) | a dedicated **hack session** in `PKForge.Engine`, which reads and writes the save itself | Unbound, Radical Red, GS Chronicles |
+| uses a **custom layout** (CFRU, expansion engines, moved sections, new box storage) | a dedicated **hack session** in `PKForge.Engine`, which reads and writes the save itself | Unbound, Radical Red, GS Chronicles, Elite Redux, Soul Gold, Quetzal, Seaglass and the other expansion hacks |
 
-CFRU hacks share one engine (`CfruEngineSession`). A new CFRU hack is mostly a **profile** plus its **data tables**, which makes it the quickest kind to add.
+Two families share an engine, so a new hack of the same kind is mostly a **profile** plus its **data tables**:
+
+- **CFRU** hacks (`CfruEngineSession`);
+- **pokeemerald-expansion** hacks (`ExpansionEngineSession`). A hack that keeps the standard expansion save opens already, with the standard tables.
 
 ## What we need
 
@@ -109,7 +112,7 @@ Encounter tables and learnsets. ROM hack saves get no legality verdict, so PKFor
 
 ## How to send it
 
-- Open an issue on [GitHub](https://github.com/sofianeelhor/PKForge/issues) titled *ROM hack support: <your hack>*, or reach us on [Discord](https://discord.gg/bMtzZmTDfu).
+- Open a [ROM hack request](https://github.com/sofianeelhor/PKForge/issues/new/choose) on GitHub, or reach us on [Discord](https://discord.gg/bMtzZmTDfu).
 - Link your source repository if it is public, or attach the tables.
 - Send sample saves privately (Discord DM), not in a public issue.
 
