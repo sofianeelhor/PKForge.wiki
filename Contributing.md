@@ -1,6 +1,6 @@
 # Contributing
 
-PKForge is a GPLv3 .NET MAUI Android app. Contributions are welcome: code, data for ROM hacks, bug reports with logs.
+PKForge is a GPLv3 .NET MAUI app for Android. Code, ROM hack data and bug reports are welcome.
 
 ## Get the code
 
@@ -12,12 +12,12 @@ Two submodules come with it:
 
 | Path | What |
 |---|---|
-| `external/PKHeX` | PKForge's fork of PKHeX.Core, [sofianeelhor/PKForge-PKHeX](https://github.com/sofianeelhor/PKForge-PKHeX). It only carries what PKHeX cannot: save formats and data for games PKHeX does not know (Luminescent Platinum, Compass), one `pkforge/*` branch per change. |
-| `external/PKHeX-Plugins` | The Auto Legality Mod sources, built directly into the app by `src/PKForge.AutoMod` against the pinned PKHeX.Core so the two can never drift. |
+| `external/PKHeX` | PKForge's fork of PKHeX.Core, [sofianeelhor/PKForge-PKHeX](https://github.com/sofianeelhor/PKForge-PKHeX). It only adds what PKHeX does not have: save formats and data for games PKHeX does not know (Luminescent Platinum, Compass), one `pkforge/*` branch per change. |
+| `external/PKHeX-Plugins` | The Auto Legality Mod sources. `src/PKForge.AutoMod` builds them into the app against the pinned PKHeX.Core, so the two always match. |
 
 ## Build and test
 
-Requirements: the .NET 10 SDK with the MAUI Android workload, and the Android SDK.
+You need the .NET 10 SDK with the MAUI Android workload, and the Android SDK.
 
 ```bash
 dotnet test tests/PKForge.Engine.Tests
@@ -26,10 +26,10 @@ dotnet build src/PKForge.App/PKForge.App.csproj -f net10.0-android
 dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release -o dist/
 ```
 
-- Warnings are errors everywhere. A raw `&` or `<` in a `///` comment breaks the build.
-- Debug builds use Fast Deployment and do not run from a plain `adb install`; use a Release build for on-device testing.
-- The interface components can be previewed off-device: `dotnet run --project tools/ChromePreview` renders every component to PNG.
-- Tests that need real saves read them from `.local-testdata/` and are skipped when the file is absent. Save files are never committed.
+- Warnings are errors. A raw `&` or `<` in a `///` comment breaks the build.
+- Debug builds use Fast Deployment and do not run from a plain `adb install`. Test on a device with a Release build.
+- `dotnet run --project tools/ChromePreview` renders every interface component to PNG, without a device.
+- Tests that need real saves read them from `.local-testdata/` and are skipped when the file is missing. Save files are never committed.
 
 ## Architecture
 
@@ -37,30 +37,38 @@ dotnet publish src/PKForge.App/PKForge.App.csproj -f net10.0-android -c Release 
 
 | Project | Role |
 |---|---|
-| `PKForge.App` | The MAUI Android app: pages, view models, services, controller routing, the second screen. Never touches PKHeX directly. |
-| `PKForge.Chrome` | The DS / PKSM-style drawing kit the UI is built from. |
-| `PKForge.Engine` | PKHeX adapters and format detection. `SaveEngine` opens bytes into an `ISaveEngineSession`; ROM hack sessions live here too. |
-| `PKForge.Infrastructure` | Android folder access, per-emulator save discovery, the Bank store, restore points, the safe writer. |
-| `PKForge.Domain` | Interfaces and records shared by all projects. No PKHeX. |
+| `PKForge.App` | The MAUI Android app: pages, view models, services, controller routing, the second screen. It never calls PKHeX directly. |
+| `PKForge.Chrome` | The drawing kit the interface is built from. |
+| `PKForge.Engine` | PKHeX adapters and format detection. `SaveEngine` opens bytes into an `ISaveEngineSession`. The ROM hack sessions are here too. |
+| `PKForge.Infrastructure` | Android folder access, save discovery for each emulator, the Bank, restore points, the safe writer. |
+| `PKForge.Domain` | Interfaces and records shared by every project. No PKHeX. |
 | `PKForge.AutoMod` | Builds the Auto Legality Mod against the pinned PKHeX.Core. |
 | `tools/` | Generators and previews: data tables, sprite packs, event archives, dex facts. |
 
-## Rules the codebase keeps
+## Rules of the codebase
 
-1. **Data safety comes first.** Every write is validated, then backed up with a restore point, then written, bulk operations included. An invalid candidate means no backup and no write, and tests cover it.
-2. **Offline first.** Assets are bundled or cached; the app works without a network.
-3. **Layering.** The App uses the Engine and Infrastructure, which both build on Domain. Game-specific behaviour lives in the Engine, not in the fork.
-4. **No secrets in the app.** API keys such as the SteamGridDB key are gitignored and must never end up in an APK.
-5. **Evidence.** Save-format work cites its source (engine source, a real save used for validation, a pinned commit), and data tables record where they come from.
+1. Saves come first. Every write is validated, then a restore point is made, then the save is written, bulk operations included. An invalid result means no restore point and no write, and tests cover it.
+2. The app works offline. Assets are bundled or cached.
+3. The App uses the Engine and Infrastructure, which both build on Domain. Game-specific code goes in the Engine, not in the fork.
+4. No secrets in the app. API keys such as the SteamGridDB key are gitignored and never go into an APK.
+5. Save-format work says where it comes from: engine source, a real save used to check it, a pinned commit. Data tables record their source too.
 
 ## Pull requests
 
-- Branch from `main`.
+- Branch from `main` and keep one change per pull request. Small ones get read first.
 - Open an issue before a big change, so we agree on it before you write it.
-- Keep one change per pull request, with tests for engine changes. Small ones are read first.
-- Commit subjects use a short prefix: `feat:`, `fix:`, `docs:`, `release:`.
-- Describe how you verified the change: tests run, device tested, saves used.
+- Engine changes come with tests.
+- Say how you checked the change: tests run, device, saves used.
+- Commit subjects start with `feat:`, `fix:`, `docs:` or `release:`.
+
+These are closed without review:
+
+- pull requests that list Claude or another AI agent as an author or co-author (a `Co-Authored-By` trailer, a "Generated with" line);
+- pull requests that no human read and tested before opening them;
+- untested or low-effort pull requests (slop), whatever wrote them.
+
+There is no rule against using AI tools. You are expected to understand every line you send, to have tested it, and to follow the rules on this page.
 
 ## Reporting bugs
 
-[Open an issue](https://github.com/sofianeelhor/PKForge/issues/new/choose) and pick the form that fits: a bug, a save that is not found, a ROM hack, or an idea. For a bug, attach the zip from **Settings > Help and about > Share logs** and say exactly what you did. The more detailed a report is, the faster it gets fixed.
+[Open an issue](https://github.com/sofianeelhor/PKForge/issues/new/choose) and pick the form that fits: a bug, a save that is not found, a ROM hack, or an idea. For a bug, attach the zip from **Settings > Help and about > Share logs** and say exactly what you did.
